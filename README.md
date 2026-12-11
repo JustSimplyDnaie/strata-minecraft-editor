@@ -1,0 +1,121 @@
+# Strata by JustSimplyDnaie
+
+**The extremely powerful, all-in-one Minecraft NBT editor.**
+
+Strata opens Java and Bedrock worlds of any size, from a fresh survival world to a 1 GB+ multiplayer
+server, and lets you see and change everything inside them: every NBT value, every player and their
+inventory, blocks, biomes, entities, block entities and structures. It also helps you **identify players**
+from the clues a world keeps, and checks worlds for corruption. You get a fast 2D map, a 3D view
+and undo for world edits. It is one desktop app, with no Java runtime or Python needed.
+
+> NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
+
+---
+
+## What it does
+
+**NBT editing, made friendly**
+- Every NBT file and every NBT record inside a world: level.dat, players, chunks, entities, block
+  entities, global records (scoreboard, maps, villages, portals…), loose `.dat` / `.nbt` /
+  `.mcstructure` files.
+- **Forms instead of raw trees.** level.dat opens as World settings, Spawn, Time and weather, and
+  Game rules (as checkboxes), plus Abilities and Experiments. Players open as Status, Position, an
+  **inventory and ender-chest editor laid out like the game**, Effects and Spawn point. Containers,
+  signs and spawners get their own forms.
+- Every other field is **grouped by category** (Identity, Health & combat, Position & movement,
+  Inventory & items…), each collapsible and searchable.
+- The **raw NBT tree** is one click away: add, rename, delete and reorder tags, edit as SNBT, search,
+  copy and paste. Big or little endian; gzip, zlib or uncompressed; Bedrock level.dat headers are kept.
+
+**World editing**
+- Open a world folder or a `.mcworld` directly. Strata works on its own copy and exports back to `.mcworld`.
+- **2D map** of the whole world with levels of detail; worlds with about 190,000 chunks open and pan smoothly.
+  - Block or biome colouring, grid, scale bar, measuring, Go to.
+  - Spawn and player markers, with nearby players merged into numbered clusters.
+- **3D view**: fly around with real block textures. Place, break and pick blocks, see players and entities, and open anything's NBT with a click.
+- Selections: fill, replace, biome fill, copy/paste, delete chunks, find blocks, list entities.
+- **Structures**: export and import `.mcstructure` (Bedrock) and structure `.nbt` (Java) with rotation and mirroring.
+- **Undo / redo** for world edits; a backup before Strata first overwrites a file.
+
+**World health check**
+- Scans every chunk, block, entity, player and record for corrupted or unusual data: broken chunks,
+  dangling or orphaned entities, block entities with no block, impossible player values, bad items and more.
+- Safe, specific fixes, one at a time or all of a kind. Fixes that can be undone are marked; the rest ask you to confirm first.
+
+**Player identification**
+- Every player in one searchable list. Bedrock account-ID records are folded into their player.
+- **Investigate: "who is this player?"** Worlds never store gamertags, so Strata gathers the clues the
+  world does hold, on request, for one player at a time:
+  - account IDs, last position, bed, game mode and level
+  - every item they hold, including inside shulker boxes, each with a **Go** button that opens it in the
+    inventory editor
+  - books they carry, with their authors and the authors' Xbox account numbers (XUIDs)
+  - **who wrote which sign**: Bedrock signs keep their writer's XUID, so Strata links them to the names
+    in books
+  - signs near their base, pets they own, named mobs nearby, neighbours and scoreboard scores
+  - the most telling findings are listed first
+- Please respect players' privacy: Investigate is for running and repairing your world, not for
+  tracking people down.
+- Nicknames you give players are kept on your PC per world.
+
+## Supported versions
+
+| | |
+|---|---|
+| **Java Edition** | 1.13 and newer (Anvil worlds, including LZ4-compressed chunks) |
+| **Bedrock Edition** | 1.2.13 and newer (LevelDB worlds, sub-chunk formats 1, 8 and 9; `.mcworld`) |
+| **NBT files** | Any NBT file (`.dat`, `.nbt`, `.mcstructure`, `.schem`, `.litematic`…): big or little endian, gzip, zlib or uncompressed |
+
+Older and other editions are on the [roadmap](#roadmap).
+
+## Account
+
+Strata needs a free **dnaie.com account**. You sign in once in your browser, and Strata remembers you for 30 days. That is the only requirement: no payment and no subscription. (Already have a Retesseo Loop account? You can pick it on the dnaie.com sign-in page.)
+
+**Privacy:** Strata signs in only to check your account. Your worlds and files never leave your PC, and there is no tracking or telemetry.
+
+## Download
+
+Windows 10/11 (64-bit). Download `strata.exe` from the latest release and run it; there's no installer.
+The 3D view needs a GPU with DirectX 12 or Vulkan.
+
+Strata checks for updates on start. When a new version is out, it asks before updating, and checks the download's SHA-256 before switching over.
+
+Windows may warn that the publisher is unknown, because the app isn't code-signed yet. Each release
+lists the file's SHA-256 so you can check your download.
+
+**Always keep a backup of worlds you care about.** Strata never edits a `.mcworld` in place. It does
+edit world folders you open directly, so back those up first.
+
+## Versioning
+
+Strata uses [Semantic Versioning](https://semver.org): `MAJOR.MINOR.PATCH`.
+
+- **While in beta (0.x):** a new MINOR version (0.2.0) adds features; a PATCH version (0.1.1) only fixes bugs.
+- **From 1.0.0:** a new MAJOR version is reserved for changes that could affect how your existing files are handled.
+- **Version and build:** each build shows its version and build stamp in **Help → About** and in the
+  sidebar, for example `Strata 0.1.0 beta (2026-12-11 · c297e91)`.
+- **Changelog:** every release is listed in [CHANGELOG.md](CHANGELOG.md).
+
+## Roadmap
+
+- **Wider version support**, built so new formats plug in without touching the editor:
+  - Java Edition before 1.13: numeric block IDs, McRegion and Alpha worlds.
+  - Bedrock / Pocket Edition before 1.2.13: legacy sub-chunks, LevelDB-era worlds, then `chunks.dat` worlds.
+  - Minecraft Education Edition worlds, and console Bedrock exports.
+  - Legacy Console Edition saves (Xbox 360 / PS3 / Wii U / Switch) as a stretch goal.
+  - Version-aware forms that show only the fields your game version uses.
+- macOS and Linux builds.
+
+## Terms
+
+Strata is free to use. You may not sell it or redistribute modified copies. It is provided "as is",
+without warranty of any kind; use it at your own risk and keep backups.
+© 2026 JustSimplyDnaie. All rights reserved.
+
+Minecraft is a trademark of Mojang Synergies AB. Strata ships no Mojang assets.
+
+The 3D view's default textures are **Pixel Perfection Chorus Edition** by XSSheep and contributors,
+licensed CC BY-SA 4.0 (https://github.com/Athemis/PixelPerfectionCE). They are downloaded
+separately and are not part of Strata. You can also use your own resource pack. See
+THIRD_PARTY_NOTICES.txt for the open-source libraries Strata uses.

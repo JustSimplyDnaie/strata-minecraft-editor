@@ -1,0 +1,40 @@
+STRATA BY JUSTSIMPLYDNAIE: TERMS OF USE
+Version 0.1.0 · December 2026
+
+1. Free to use. You may download and use Strata for free, for personal or commercial work on
+   your own Minecraft worlds and files.
+
+2. No resale or modified copies. You may not sell Strata, or redistribute modified copies of
+   it. You may share the official download link. Strata is closed-source; do not reverse
+   engineer it beyond what the law allows.
+
+3. Account. Strata requires a free dnaie.com account. You sign in through your web browser on
+   dnaie.com; Strata never sees your password. dnaie.com's own terms and privacy policy cover
+   your account.
+
+4. What Strata sends over the internet:
+   - Signing in: to dnaie.com, to check your account (your account ID and username come back).
+   - Update checks: about once a day, Strata asks GitHub whether a newer version exists, and
+     downloads it only if you click Update.
+   - Textures: the free default texture pack is downloaded from GitHub only if you ask for it.
+   Your worlds, files and edits never leave your PC. There is no tracking or telemetry.
+
+5. Your worlds. Always keep backups. Strata works on a copy when you open a .mcworld, and backs
+   up a file before it first overwrites it, but editing worlds can still go wrong.
+
+6. Player privacy. Strata can show clues about who players are (for example who wrote a sign).
+   Use this to run and repair your own worlds and servers, not to track people down or to
+   reveal who someone is without their consent, and follow the privacy laws that apply to you.
+
+7. No warranty. Strata is provided "as is", without warranty of any kind. To the extent the law
+   allows, JustSimplyDnaie is not liable for any loss or damage, including lost worlds or data,
+   arising from its use.
+
+8. Changes. These terms may be updated with new versions of Strata.
+
+Minecraft is a trademark of Mojang Synergies AB. Strata is NOT AN OFFICIAL MINECRAFT PRODUCT
+and is NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT. Strata ships no Mojang assets.
+
+Third-party software and textures: see THIRD_PARTY_NOTICES.txt.
+
+© 2026 JustSimplyDnaie. All rights reserved.
