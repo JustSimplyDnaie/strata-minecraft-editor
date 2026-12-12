@@ -58,6 +58,15 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
   tracking people down.
 - Nicknames you give players are kept on your PC per world.
 
+## AI assistants (MCP and command line)
+
+Ask an AI assistant to find things in a world ("where are the elytras?", "who wrote the sign saying welcome?") and let Strata show them.
+
+- **MCP server:** `strata.exe --mcp`. For Claude Code: `claude mcp add --scope user strata -- "C:\path\to\strata.exe" --mcp`. For Claude Desktop and other clients: `{"mcpServers":{"strata":{"command":"C:\\path\\to\\strata.exe","args":["--mcp"]}}}`. Settings → AI assistants has buttons that copy these.
+- **Command line:** `strata find-items --item elytra`, `strata find-signs --text welcome`, `strata list-players`, `strata investigate <player>`, `strata show --x 100 --z -20 --3d`, `strata call <tool> '<json>'`, `strata tools`, `strata help`. Add `--json` for structured output.
+- Tools are read-only. With `--world <folder>` (or the `world` argument) a world is opened read-only, no setting needed. Without it they use the world open in Strata, which needs Settings → AI assistants → "Let AI assistants on this PC read the open world" (off by default). That link only listens on 127.0.0.1 and needs a secret token stored in `%LOCALAPPDATA%\Strata\mcp-link.json`.
+- Privacy: world data you ask about (player names, XUIDs, positions, sign text, books) is sent to your AI assistant's provider. Only enable this for worlds you're allowed to share.
+
 ## Supported versions
 
 | | |

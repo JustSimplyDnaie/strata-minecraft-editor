@@ -3,7 +3,67 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
-## [Unreleased]
+## [0.6.0] beta — 2026-12-12
+
+- AI assistants: `strata --mcp` is an MCP server (Claude Code, Claude Desktop, Cursor...) and `strata <tool>` a command line with the same read-only tools: find items (by id, name or enchantment), signs, block entities, players, investigate a player, blocks, raw NBT, world health, and "show in app" to jump Strata's map or 3D view to what was found. Settings → AI assistants (off by default) lets them use the world open in Strata; copy-paste setup for Claude Code and other clients.
+- World screen → "Cheats…": scans for cheat settings (Bedrock commandsEnabled, the hasBeenLoadedInCreative achievement lock, creative default, experiments, behaviour packs, education features; Java allowCommands, data packs) and cheat activity (creative/operator players, command/structure blocks, barriers and light blocks, command block minecarts, items survival can't have, over-max enchantments and stacks, changed gamerules), each with Required / Optional / Evidence badges and Go buttons. "Just turn cheats off" or "Remove everything cheat-related" preselect fixes you can tick or untick; a summary shows every change, a backup is made next to the world, and block/entity changes can be undone. Optional, clearly marked risky clean-up of a behaviour pack's files and the content it added (blocks, entities, items, tags, scoreboard objectives, dynamic properties, saved structures).
+
+## [0.5.2] beta — included in 0.6.0
+
+- Bedrock worlds whose save is missing database files now open (what's there is shown) with a clear warning, instead of failing with "cannot find the file".
+
+## [0.5.1] beta — included in 0.6.0
+
+- Worlds found on this PC open as a copy by default (safe while Minecraft is running: the game rewrites its database while playing). Live read-only opening is still in the right-click menu.
+
+## [0.5.0] beta — included in 0.6.0
+
+- Sidebar "On this PC": worlds found automatically in Minecraft Java, Bedrock (current + Store + Preview) and launchers (Prism, MultiMC, CurseForge, Modrinth, ATLauncher, GDLauncher). Click opens read-only; right-click → Edit a copy (the game's save is never changed).
+
+## [0.4.1] beta — included in 0.6.0
+
+- 3D: beds render at bed height with the pack's bed texture (Bedrock beds show red; their colour isn't known to the 3D view yet).
+
+## [0.4.0] beta — included in 0.6.0
+
+- 3D: players inside blocks can be selected; the investigated player's bed is outlined; icons above their head show a set spawn (bed) or world spawn (crossed bed).
+- 3D: chests, shulker boxes and hoppers use pack textures; click a container to open its contents.
+- 3D: armour uses the texture pack's armour textures when it has them.
+- Map: zoom out far enough to see the whole world on big worlds; bed / world-spawn icons for the investigated player and their bed marked.
+- Bedrock books: author names are treated as chosen by the writer; only the XUID identifies them.
+- Save the gamertag you looked up for a XUID (stored on this PC only).
+- Optional download of the official Minecraft textures straight from Mojang (you need to own Minecraft).
+- The sign-in browser tab tries to close itself after 20 s.
+
+## [0.3.3] beta — included in 0.6.0
+
+- Subtler 3D player highlight (thin outline, faint beam above the head, light ring) so armour and items stay visible.
+
+## [0.3.2] beta — included in 0.6.0
+
+- Players saved on the same spot: clicking the stack lists them so you can pick one.
+
+## [0.3.1] beta — included in 0.6.0
+
+- Preference sync matches the live dnaie.com service (quoted version checks, first-save and busy replies handled, safe delete, device name shown under My Account).
+- Version shown in the window title from the first moment.
+
+## [0.3.0] beta — included in 0.6.0
+
+- Settings page (File → Settings…, Ctrl+,): general, appearance (text size, reduce motion), map, 3D, Investigate defaults.
+- Optional sync of Strata preferences to your dnaie.com account (off by default; dnaie.com's privacy policy applies; max 10 MB; delete any time).
+- World health: Quick scan (~3 s) and Full scan (~9 s), why-it-matters notes, new fixes (duplicate ids, item piles, player values, broken links, items inside shulkers/bundles).
+- Optimise: see where space goes (orphan entities, bloated palettes, unused maps, old records…) with Safe/Review/Risky labels, previews, undo or backup, and database compaction.
+- 3D: signs drawn with their text as in the game; players wear their armour and hold their items; the investigated player is highlighted.
+- Go buttons open the 3D view looking at the spot; Investigate shows signs as sign cards.
+
+## [0.2.0] beta — included in 0.6.0
+
+- Tabs: several worlds and NBT files open at once (Ctrl+Tab, Ctrl+W, Ctrl+T).
+- Game-map style 2D map (Minecraft map colours, slope shading, water depth); Detailed style kept.
+- Player lists sort by name or profile size (bytes + items held).
+- Investigate: explicit places (bed/respawn or world spawn, last position, last death) with Go; signs grouped by place and collapsed; XUID gamertag lookup buttons.
+- Every build shows its version and build stamp (date, time, commit) in the sidebar, About box and title bar.
 
 ## [0.1.0] beta — first release
 
