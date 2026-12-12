@@ -3,6 +3,10 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.8.1] beta — 2026-12-12
+
+- Export to Minecraft as a new world: its in-game name now starts with "Strata-" (e.g. "Strata-SimplySurvival 2026").
+
 ## [0.8.0] beta — 2026-12-12
 
 - Transfer player… (right-click a player): packs up their inventory, armour, offhand, ender chest and XP (as bottles o' enchanting, total XP ÷ 7 rounded up) with every item's NBT kept, then empties the player. Choose nested shulker boxes ("Inventory", "Ender chest", "XP: N levels (B bottles)" inside one outer box, put in the player's own or another player's first free slot) or a filled double chest at a spot (prefilled from the player's position or the 3D selection; the chest placement can be undone). Optional: full health and hunger, clear effects, reset spawn point. The player's NBT is backed up next to the world first; read-only worlds can't apply.
