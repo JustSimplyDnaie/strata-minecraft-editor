@@ -3,6 +3,16 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.7.3] beta — 2026-12-12
+
+- World health: no more 1,000-per-kind limit. Groups show their full count and Fix all fixes every problem of that kind in one go.
+- Go highlights where it goes: the block is outlined in 3D (Esc clears it) and a copper ring marks the spot on the 2D map.
+- World health: sulfur, potent sulfur, sulfur spikes and cinnabar are known blocks; old vanilla names (grass, tallgrass, red_flower...) are labelled as older names, and unknown minecraft: blocks as probably newer than Strata, instead of "not vanilla".
+
+## [0.7.2] beta — 2026-12-12
+
+- Recent worlds are now opt-in: Settings > General > Remember recent worlds and files (off by default). With it off, Strata keeps no list of what you opened and never reopens a world on start.
+
 ## [0.7.1] beta — 2026-12-12
 
 - Fix: the app froze while the Export to Minecraft window was open (the check for a running Minecraft now runs in the background).
