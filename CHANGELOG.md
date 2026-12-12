@@ -3,6 +3,10 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.7.0] beta — 2026-12-12
+
+- Export to Minecraft...: put an edited world back into the game, as a new world or replacing the save it was copied from (worlds opened from On this PC; the old save is moved to Strata's backups first). Refuses while Minecraft is running.
+
 ## [0.6.1] beta — 2026-12-12
 
 - Cheats…: behaviour packs show version, author, source (Marketplace Add-On / Marketplace / world template / custom) and whether they run scripts; Marketplace Add-Ons keep achievements on, so they're no longer marked Required.
