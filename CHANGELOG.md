@@ -3,6 +3,13 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.6.1] beta — 2026-12-12
+
+- Cheats…: behaviour packs show version, author, source (Marketplace Add-On / Marketplace / world template / custom) and whether they run scripts; Marketplace Add-Ons keep achievements on, so they're no longer marked Required.
+
+- Players: right-click a player → "Save player as NBT…" (raw NBT in the edition's own format) or "Save player as Strata file…" (.strataplayer: the NBT plus edition, world, player key, name hint, date and Minecraft version). "Apply profile from…" copies chosen parts (inventory, armour + offhand, ender chest by default; XP, health/hunger, effects, position, spawn, game mode, everything else optional) from a file or another player in the same world; UUIDs and account ids are never copied, other editions are refused, read-only worlds can't apply.
+- Inventories, ender chests, containers, shulker boxes and bundles look like Minecraft's container screens: item icons from the texture pack picked for 3D (pixel-crisp, stack counts, enchant glint; names as before when there is no pack or texture), a game-style hover tooltip (name, enchantments, lore, durability, id), and a “Grid + list” view listing every item by name and enchantments beside the grid. Bundles open like shulker boxes in Java 1.20.5+, older Java and Bedrock worlds, and item search (Investigate, AI tools, Cheats) looks inside them.
+
 ## [0.6.0] beta — 2026-12-12
 
 - AI assistants: `strata --mcp` is an MCP server (Claude Code, Claude Desktop, Cursor...) and `strata <tool>` a command line with the same read-only tools: find items (by id, name or enchantment), signs, block entities, players, investigate a player, blocks, raw NBT, world health, and "show in app" to jump Strata's map or 3D view to what was found. Settings → AI assistants (off by default) lets them use the world open in Strata; copy-paste setup for Claude Code and other clients.
