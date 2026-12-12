@@ -3,6 +3,10 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.9.0] beta — 2026-12-12
+
+- Book reader: read written books and books & quills as pages instead of raw NBT. Open it by double-clicking a book (or right-click > Read, or "Read book…" in the item editor) in the inventory, ender chest, container, shulker box and bundle editors, or with "Read" next to each book in Investigate. Shows the title, the author ("signed as", since the name is free text), the writer's Xbox account (XUID, with your saved gamertag and the look-up button) and the generation, with "Page 2 of 14", previous / next buttons and the arrow keys. Colours, italic, underline and strikethrough show as in the game (§ codes and JSON text). "Copy all text" and an "All pages" view for reading the whole book in one scroll. Reads Bedrock, Java before 1.20.5 and Java 1.20.5+ books. Read-only for now.
+
 ## [0.8.1] beta — 2026-12-12
 
 - Export to Minecraft as a new world: its in-game name now starts with "Strata-" (e.g. "Strata-SimplySurvival 2026").
