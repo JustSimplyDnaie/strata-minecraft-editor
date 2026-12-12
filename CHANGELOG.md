@@ -3,6 +3,10 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.7.4] beta — 2026-12-12
+
+- Fix: item icons for items whose Bedrock and Java names differ (undyed shulker box, cobweb, lily pad, jack o'lantern, music discs and more) now load from a texture pack of the other edition.
+
 ## [0.7.3] beta — 2026-12-12
 
 - World health: no more 1,000-per-kind limit. Groups show their full count and Fix all fixes every problem of that kind in one go.
