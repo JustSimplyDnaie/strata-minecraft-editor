@@ -3,6 +3,10 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.7.1] beta — 2026-12-12
+
+- Fix: the app froze while the Export to Minecraft window was open (the check for a running Minecraft now runs in the background).
+
 ## [0.7.0] beta — 2026-12-12
 
 - Export to Minecraft...: put an edited world back into the game, as a new world or replacing the save it was copied from (worlds opened from On this PC; the old save is moved to Strata's backups first). Refuses while Minecraft is running.
