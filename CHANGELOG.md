@@ -3,6 +3,15 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.8.0] beta — 2026-12-12
+
+- Transfer player… (right-click a player): packs up their inventory, armour, offhand, ender chest and XP (as bottles o' enchanting, total XP ÷ 7 rounded up) with every item's NBT kept, then empties the player. Choose nested shulker boxes ("Inventory", "Ender chest", "XP: N levels (B bottles)" inside one outer box, put in the player's own or another player's first free slot) or a filled double chest at a spot (prefilled from the player's position or the 3D selection; the chest placement can be undone). Optional: full health and hunger, clear effects, reset spawn point. The player's NBT is backed up next to the world first; read-only worlds can't apply.
+- Fix: written books stack to 16 (both editions) and cakes stack on Bedrock, so World health and Cheats no longer flag them as bad stacks.
+- Chunks are outlined: selected chunks get a copper outline on the 2D map, and Go to a chunk selects and outlines it on the map and as a column in 3D.
+- Optimise: no more typing DELETE. Apply asks once (a backup is made by default); only skipping the backup on a big change needs one extra tick.
+- Fix: the window no longer freezes while a world's database is compacted (it stays responsive and shows progress).
+- Fix: Export to Minecraft no longer copies Strata's own backups (the compaction backup folder, .strata-bak files) into the game save, which could double its size.
+
 ## [0.7.4] beta — 2026-12-12
 
 - Fix: item icons for items whose Bedrock and Java names differ (undyed shulker box, cobweb, lily pad, jack o'lantern, music discs and more) now load from a texture pack of the other edition.
