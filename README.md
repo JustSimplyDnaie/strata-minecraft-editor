@@ -20,7 +20,7 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
   `.mcstructure` files.
 - **Forms instead of raw trees.** level.dat opens as World settings, Spawn, Time and weather, and
   Game rules (as checkboxes), plus Abilities and Experiments. Players open as Status, Position, an
-  **inventory and ender-chest editor laid out like the game**, Effects and Spawn point. Containers,
+  **inventory, ender-chest and container screens that look like the game's**, with item icons from your texture pack and game-style tooltips, Effects and Spawn point. Containers,
   signs and spawners get their own forms.
 - Every other field is **grouped by category** (Identity, Health & combat, Position & movement,
   Inventory & items…), each collapsible and searchable.
@@ -57,6 +57,34 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
 - Please respect players' privacy: Investigate is for running and repairing your world, not for
   tracking people down.
 - Nicknames you give players are kept on your PC per world.
+
+**Worlds on this PC**
+- The sidebar finds your worlds automatically: Minecraft Java, Bedrock (including Store and Preview) and the
+  Prism, MultiMC, CurseForge, Modrinth, ATLauncher and GDLauncher launchers. A world opens as a safe copy, so
+  the game's own save is never touched while you work.
+- **Export to Minecraft** puts your edited world back into the game, as a new world ("Strata-<name>") or by
+  replacing the save it came from. The old save is moved to Strata's backups first, and it refuses while
+  Minecraft is running.
+- Several worlds and NBT files open at once in tabs.
+
+**Cheats scan**
+- Finds cheat settings (Bedrock commands and the achievements lock, creative default, experiments, behaviour
+  packs; Java allowCommands and data packs) and cheat activity (creative or operator players, command blocks,
+  items survival can't have, over-max enchantments and stacks, changed game rules).
+- "Just turn cheats off" or "Remove everything cheat-related" picks the fixes for you to review. A backup is
+  made first, and Bedrock achievements come back on. Marketplace Add-Ons are told apart, since they keep
+  achievements on.
+
+**Players**
+- **Save a player** as NBT or as a `.strataplayer` file, and **Apply profile from…** to copy their inventory,
+  armour, ender chest and more onto another player, never their identity.
+- **Transfer player…** packs everything a player owns (inventory, ender chest, XP as bottles) into nested
+  shulker boxes or a double chest, then empties them.
+- **Book reader**: written books and books & quills open as pages.
+
+**Optimise**
+- See where a world's space goes (orphan entities, bloated palettes, unused maps, old records…) with
+  Safe / Review / Risky labels, previews, undo or a backup, and database compaction.
 
 ## AI assistants (MCP and command line)
 
