@@ -3,6 +3,13 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.10.0] beta — 2026-12-13
+
+- Strata has its own icon: in the window, the taskbar, and on strata.exe itself (Explorer, shortcuts, pinned icons). The exe also carries its version and name in Properties > Details.
+- Discord Rich Presence (opt-in, Settings > Discord): "Show Strata in Discord" shows that you're using Strata on your Discord profile ("Editing a Minecraft world" with the edition, or "Idle", and how long). Off by default; the world name is only included if you also tick "Include the world name". Only the Discord app on your PC is contacted, and the setting stays on this PC (never synced).
+- AI assistants can change the open world (opt-in, Settings > AI assistants > "Let AI assistants change the open world", off by default and only with the read switch on): new tools `set_blocks` (at most 4096 blocks per call), `set_nbt` (player, level.dat or a block entity, by a path like `Inventory[3].Count`, showing old → new), `give_item`, `remove_item` and `apply_health_fix` (fixes from the last `world_health` scan, which now numbers its issues). The setting is checked on every call, read-only worlds refuse, and every change shows in the status bar ("AI assistant: … (Ctrl+Z to undo)") and under "Recent AI changes". Block and block-entity changes are one undo step; player and level.dat changes are backed up next to the world first. Changes go to Strata's copy and only reach Minecraft when you save and export.
+- Command line: `strata set-blocks`, `set-nbt`, `give-item`, `remove-item` and `apply-health-fix` (with `--json`). They use the world open in the app; with `--world <folder> --allow-writes` they edit that folder in place instead (never one inside Minecraft's own worlds folder).
+
 ## [0.9.0] beta — 2026-12-12
 
 - Book reader: read written books and books & quills as pages instead of raw NBT. Open it by double-clicking a book (or right-click > Read, or "Read book…" in the item editor) in the inventory, ender chest, container, shulker box and bundle editors, or with "Read" next to each book in Investigate. Shows the title, the author ("signed as", since the name is free text), the writer's Xbox account (XUID, with your saved gamertag and the look-up button) and the generation, with "Page 2 of 14", previous / next buttons and the arrow keys. Colours, italic, underline and strikethrough show as in the game (§ codes and JSON text). "Copy all text" and an "All pages" view for reading the whole book in one scroll. Reads Bedrock, Java before 1.20.5 and Java 1.20.5+ books. Read-only for now.

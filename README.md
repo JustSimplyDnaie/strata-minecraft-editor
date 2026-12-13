@@ -82,6 +82,9 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
   shulker boxes or a double chest, then empties them.
 - **Book reader**: written books and books & quills open as pages.
 
+**Discord**
+- Optional Rich Presence (Settings → Discord, off by default): shows "Editing a Minecraft world" on your Discord profile; the world name only if you allow it.
+
 **Optimise**
 - See where a world's space goes (orphan entities, bloated palettes, unused maps, old records…) with
   Safe / Review / Risky labels, previews, undo or a backup, and database compaction.
@@ -92,7 +95,8 @@ Ask an AI assistant to find things in a world ("where are the elytras?", "who wr
 
 - **MCP server:** `strata.exe --mcp`. For Claude Code: `claude mcp add --scope user strata -- "C:\path\to\strata.exe" --mcp`. For Claude Desktop and other clients: `{"mcpServers":{"strata":{"command":"C:\\path\\to\\strata.exe","args":["--mcp"]}}}`. Settings → AI assistants has buttons that copy these.
 - **Command line:** `strata find-items --item elytra`, `strata find-signs --text welcome`, `strata list-players`, `strata investigate <player>`, `strata show --x 100 --z -20 --3d`, `strata call <tool> '<json>'`, `strata tools`, `strata help`. Add `--json` for structured output.
-- Tools are read-only. With `--world <folder>` (or the `world` argument) a world is opened read-only, no setting needed. Without it they use the world open in Strata, which needs Settings → AI assistants → "Let AI assistants on this PC read the open world" (off by default). That link only listens on 127.0.0.1 and needs a secret token stored in `%LOCALAPPDATA%\Strata\mcp-link.json`.
+- **Changing worlds (opt-in):** with Settings → AI assistants → "Let AI assistants change the open world" (off by default, needs the read switch), assistants can also `set_blocks` (up to 4,096 per call), `set_nbt` (player, level.dat or block entity, e.g. `Inventory[3].Count`), `give_item`, `remove_item` and `apply_health_fix`. Every change shows in the status bar and under "Recent AI changes"; block changes undo with Ctrl+Z, player and level.dat changes are backed up next to the world first. Changes go to Strata's copy and reach Minecraft only when you save and export. CLI: `strata set-blocks`, `set-nbt`, `give-item`, `remove-item`, `apply-health-fix`; `--world <folder> --allow-writes` edits a folder in place but never one of Minecraft's own save folders.
+- Read tools: with `--world <folder>` (or the `world` argument) a world is opened read-only, no setting needed. Without it they use the world open in Strata, which needs Settings → AI assistants → "Let AI assistants on this PC read the open world" (off by default). That link only listens on 127.0.0.1 and needs a secret token stored in `%LOCALAPPDATA%\Strata\mcp-link.json`.
 - Privacy: world data you ask about (player names, XUIDs, positions, sign text, books) is sent to your AI assistant's provider. Only enable this for worlds you're allowed to share.
 
 ## Supported versions
