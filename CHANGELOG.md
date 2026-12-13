@@ -3,6 +3,10 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.10.1] beta — 2026-12-13
+
+- Discord Rich Presence shows "Strata by JustSimplyDnaie" and a "Strata homepage" button (visible to people viewing your profile).
+
 ## [0.10.0] beta — 2026-12-13
 
 - Strata has its own icon: in the window, the taskbar, and on strata.exe itself (Explorer, shortcuts, pinned icons). The exe also carries its version and name in Properties > Details.
