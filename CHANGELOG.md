@@ -3,6 +3,38 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.11.0] beta — 2026-12-16
+
+**AI assistants can build and analyse**
+- Build tools (with "Let AI assistants change the open world" on): `fill` boxes (solid, hollow, walls, outline, frame; replace or keep filters; block mixes like `70%stone_bricks,30%mossy_stone_bricks`), `shape` (sphere, dome, cylinder, cone, pyramid, line), `clone_region` (copy or move, rotate, mirror), `place_blueprint`, `place_structure` (Java .nbt, Bedrock .mcstructure, Sponge .schem) and `build`, which runs up to 200 steps as one Ctrl+Z.
+- Blueprints: a compact text format (one character per block, layers of rows). `export_blueprint` copies any build as text, and `place_blueprint` places it anywhere, turned or mirrored, even in a world of the other edition.
+- Systems in one call: `place_commands` (impulse or repeating plus chain command blocks, conditional, always active), `place_sign` (front and back text, colour, glow, wax) and `fill_container` (chests, barrels, shulker boxes; "diamond 200" splits into stacks).
+- `undo_ai` undoes the assistant's last 1-10 changes, and refuses if the area changed since unless forced.
+- Analysis with short answers: `world_overview`, `map_area` (top-down text map or heights), `block_stats` (whole areas or dimensions, sampled when large), `find_blocks` (per-chunk counts and nearest spots), `count_entities`, `read_scoreboard`, `diff_regions` (or a build against its blueprint) and `nbt_keys`.
+- Raw NBT: `set_nbt` now edits Bedrock database records and NBT files in the world folder, with several edits per call and a backup first; `read_nbt` reads whole chunks and files.
+- Java-style block states work in Bedrock worlds (and the other way round) for common blocks.
+- A built-in guide (`help`, the `strata://guide` resource and a "build" prompt) teaches assistants the tools with recipes. Everything also works from the command line (`strata call <tool> '<json>'` and short aliases).
+
+**Packs (new section)**
+- Make Bedrock resource and behaviour packs (or a linked pair), Java resource packs and datapacks.
+- Open a pack to edit its name, version and description, browse files, preview textures and edit JSON with error checking.
+- Import and export .mcpack, .mcaddon and .zip; see the packs in your Minecraft folders without changing them.
+- Convert resource packs between Java and Bedrock, with a report of what didn't convert.
+- Command builder: Java and Bedrock templates (shops paid in iron, starter kits, effects, titles, scoreboards and more); copy them or save them as functions.
+- AI tools for packs: list, read, create, convert, and write files and functions, only inside Strata's own packs folder.
+
+**Servers (new section)**
+- LAN forwarding: make a remote Bedrock server show under Friends > LAN Games on Xbox, PlayStation, Switch and phones on your network. Saved server list with start/stop, online status, players and connected devices. Design follows phantom by Justin Head (MIT); credited in THIRD_PARTY_NOTICES.txt.
+- Host a Bedrock Dedicated Server or Java server you already have (one at a time): start/stop, live console and commands, server.properties as a form or text, allow list and operators, and copying a world into it (the original is never moved or changed). Strata never downloads servers for you. Running servers stop cleanly when Strata closes.
+
+**Linux and Android**
+- Strata runs on Linux: x86_64 and ARM (aarch64) downloads with a menu entry, icon and install script. It finds worlds from the Minecraft launcher, Prism, MultiMC, ATLauncher, Modrinth, Flatpak installs, and Bedrock through mcpelauncher. Settings and data live in `~/.local/share/strata`.
+- Updates on Linux download the right Linux version, check it and swap it in.
+- New guide for Android phones (docs/BUILD-ANDROID.md): run Strata in Termux, headless for AI assistants or with a window through Termux:X11.
+
+**Other**
+- Discord Rich Presence is now on by default (the world name still only shows if you allow it). Discord is also found when installed as a Flatpak or Snap on Linux.
+
 ## [0.10.1] beta — 2026-12-13
 
 - Discord Rich Presence shows "Strata by JustSimplyDnaie" and a "Strata homepage" button (visible to people viewing your profile).

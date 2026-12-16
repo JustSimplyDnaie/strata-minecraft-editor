@@ -12,6 +12,10 @@ Textures (not part of Strata; downloaded separately on request): Pixel Perfectio
 Edition by XSSheep and contributors, licensed CC BY-SA 4.0,
 https://github.com/Athemis/PixelPerfectionCE
 
+LAN forwarding (Servers page): Strata's own Rust code follows the design of phantom by
+Justin Head (no code copied), MIT licence, Copyright (c) 2018 Justin Head,
+https://github.com/jhead/phantom . The MIT licence text is included below.
+
 Minecraft is a trademark of Mojang Synergies AB. Strata is not an official Minecraft
 product and is not approved by or associated with Mojang or Microsoft.
 
@@ -10105,3 +10109,26 @@ freely, subject to the following restrictions:
 These crates ship no separate licence file; their licence is stated in their
 Cargo metadata above (standard texts: https://spdx.org/licenses/):
 accesskit, accesskit_consumer, accesskit_windows, accesskit_winit, clipboard-win, ecolor, eframe, egui, egui-wgpu, egui-winit, egui_glow, egui_system_font_provider, emath, epaint, epaint_default_fonts, profiling, spirv
+
+==============================================================================
+phantom (https://github.com/jhead/phantom), MIT licence
+==============================================================================
+Copyright (c) 2018 Justin Head
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -82,8 +82,22 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
   shulker boxes or a double chest, then empties them.
 - **Book reader**: written books and books & quills open as pages.
 
+**Packs**
+- Create and edit Bedrock resource and behaviour packs, Java resource packs and datapacks: details, files,
+  texture previews and JSON with error checking. Import and export .mcpack, .mcaddon and .zip.
+- Convert texture packs between Java and Bedrock, with a list of anything that didn't convert.
+- **Command builder:** ready-made commands for both editions (iron shops, kits, effects, titles,
+  scoreboards…), copied or saved straight into your pack as functions.
+- Packs in Minecraft's folders are only read; Strata works on its own copies.
+
+**Servers**
+- **Play on consoles:** show any Bedrock server under LAN Games on Xbox, PlayStation, Switch and phones on the
+  same network, with no console setup.
+- **Host a server:** run a Bedrock or Java server you already have from Strata, with a live console, easy
+  settings, player lists and one-click world copy. Strata never downloads servers for you.
+
 **Discord**
-- Optional Rich Presence (Settings → Discord, off by default): shows "Editing a Minecraft world" on your Discord profile; the world name only if you allow it.
+- Rich Presence (Settings → Discord, on by default): shows "Editing a Minecraft world" on your Discord profile; the world name only if you allow it.
 
 **Optimise**
 - See where a world's space goes (orphan entities, bloated palettes, unused maps, old records…) with
@@ -91,7 +105,14 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
 
 ## AI assistants (MCP and command line)
 
-Ask an AI assistant to find things in a world ("where are the elytras?", "who wrote the sign saying welcome?") and let Strata show them.
+Ask an AI assistant to find things in a world ("where are the elytras?", "who wrote the sign saying welcome?") and let Strata show them, or to build: houses, towers, command-block systems and shops, with undo.
+
+- **Build with AI:** fills, hollow boxes and walls, spheres, domes, cylinders, cones, pyramids, clone/move with rotation, structure files (.nbt, .mcstructure, .schem), and a `build` tool that runs many steps as one undo. Command block chains, signs and filled chests in one call.
+- **Blueprints:** copy any build as compact text (`export_blueprint`) and place it anywhere (`place_blueprint`), turned or mirrored, Java or Bedrock.
+- **World analysis:** `world_overview`, top-down text maps, block statistics for whole areas, block finders with per-chunk counts, entity counts, scoreboards and build-vs-blueprint checks, all in short answers that save the assistant's usage.
+- **Raw NBT** for power users and AI: keys, paths, Bedrock database records and world files, with automatic backups.
+- **Packs:** assistants can list, read, create, convert and write packs and functions inside Strata's packs folder.
+- **Guide:** the `help` tool (and the `strata://guide` resource) teaches assistants the tools and recipes.
 
 - **MCP server:** `strata.exe --mcp`. For Claude Code: `claude mcp add --scope user strata -- "C:\path\to\strata.exe" --mcp`. For Claude Desktop and other clients: `{"mcpServers":{"strata":{"command":"C:\\path\\to\\strata.exe","args":["--mcp"]}}}`. Settings → AI assistants has buttons that copy these.
 - **Command line:** `strata find-items --item elytra`, `strata find-signs --text welcome`, `strata list-players`, `strata investigate <player>`, `strata show --x 100 --z -20 --3d`, `strata call <tool> '<json>'`, `strata tools`, `strata help`. Add `--json` for structured output.
@@ -118,6 +139,13 @@ Strata needs a free **dnaie.com account**. You sign in once in your browser, and
 ## Download
 
 Windows 10/11 (64-bit). Download `strata.exe` from the latest release and run it; there's no installer.
+
+**Linux:** download `strata-linux-x86_64.tar.gz` (or `strata-linux-aarch64.tar.gz` for ARM), unpack it,
+then run `./strata`, or `./install.sh` to add it to your apps menu. Settings and data live in
+`~/.local/share/strata`.
+
+**Android (advanced):** see [docs/BUILD-ANDROID.md](docs/BUILD-ANDROID.md) to run Strata in Termux, headless
+for AI assistants or with a window through Termux:X11.
 The 3D view needs a GPU with DirectX 12 or Vulkan.
 
 Strata checks for updates on start. When a new version is out, it asks before updating, and checks the download's SHA-256 before switching over.
@@ -146,7 +174,7 @@ Strata uses [Semantic Versioning](https://semver.org): `MAJOR.MINOR.PATCH`.
   - Minecraft Education Edition worlds, and console Bedrock exports.
   - Legacy Console Edition saves (Xbox 360 / PS3 / Wii U / Switch) as a stretch goal.
   - Version-aware forms that show only the fields your game version uses.
-- macOS and Linux builds.
+- macOS builds.
 
 ## Terms
 
