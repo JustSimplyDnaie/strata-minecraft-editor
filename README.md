@@ -88,6 +88,7 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
 - Convert texture packs between Java and Bedrock, with a list of anything that didn't convert.
 - **Command builder:** ready-made commands for both editions (iron shops, kits, effects, titles,
   scoreboards…), copied or saved straight into your pack as functions.
+- **This world's packs:** see the behaviour and resource packs (Bedrock) or datapacks (Java) of every open world, copy or export them, and apply, add or remove them with a backup first.
 - Packs in Minecraft's folders are only read; StrataMC works on its own copies.
 
 **Servers**

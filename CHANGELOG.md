@@ -3,6 +3,13 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.11.4] beta — 2026-12-16
+
+- Packs: a new "This world's packs" tab lists the packs of every open world. Bedrock shows applied, embedded and missing behaviour and resource packs (Marketplace, world template or custom); Java shows datapacks (enabled, disabled or missing) and resources.zip. Open them read-only, copy them to My packs or export them; for worlds not opened read-only you can also apply, unapply, add from My packs or remove, with a backup first. Adding a behaviour pack to a Bedrock world warns that achievements turn off.
+- The start screen has a small, closable card for dnAI-e, JustSimplyDnaie's own AI assistant (on Windows it links to dnAI-e for Windows, elsewhere to the web app). StrataMC still works with any MCP assistant.
+- LAN relay: current Minecraft (26.x) finds LAN games a new way (NetherNet discovery on UDP 7551) instead of the old pings on 19132, so the relay never showed up. StrataMC now answers both, so the relayed server appears in the LAN list (Worlds or Friends tab). Joining goes through the server's own NetherNet join service; servers that need the player's own sign-in for that (such as Lifeboat) still refuse relayed joins, and StrataMC says so. A full NetherNet bridge for those is being worked on.
+- LAN relay, new on Windows, Linux and Android: a live checklist (relay running, Minecraft found it, you joined), connection check with latency, "Check my setup" (firewall, network type, port, server reachable; on Android notifications and battery), a warning with an "Allow in Windows Firewall" button when no LAN searches arrive (now covers UDP 19132, 19133 and 7551), the "Alternative connection fix" per server, favourites and recent servers, Android's Background restrictions shortcut and a short setup guide. Server messages show without colour codes or characters the font can't draw.
+
 ## [0.11.3] beta — 2026-12-16
 
 - Crash log: if StrataMC ever closes unexpectedly, what happened is written to `crash.log` (and on Windows `stderr.log`) in StrataMC's folder (`%LOCALAPPDATA%\Strata`). It stays on your PC; send it along when you report a crash.
