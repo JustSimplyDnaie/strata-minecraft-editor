@@ -3,6 +3,10 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.11.2] beta — 2026-12-16
+
+- Renamed to **StrataMC** (window title, start screen, Discord Rich Presence, messages). Your settings, saved sign-in, packs and backups stay where they are, and the program file is still strata.exe.
+
 ## [0.11.1] beta — 2026-12-16
 
 - Fix: an AI assistant's `undo_ai` could lose track of its recent changes when several worlds had been open, or (rarely) match the wrong world after one was closed and another opened. AI change history is now kept per world folder.

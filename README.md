@@ -1,8 +1,8 @@
-# Strata by JustSimplyDnaie
+# StrataMC by JustSimplyDnaie
 
 **The extremely powerful, all-in-one Minecraft NBT editor.**
 
-Strata opens Java and Bedrock worlds of any size, from a fresh survival world to a 1 GB+ multiplayer
+StrataMC opens Java and Bedrock worlds of any size, from a fresh survival world to a 1 GB+ multiplayer
 server, and lets you see and change everything inside them: every NBT value, every player and their
 inventory, blocks, biomes, entities, block entities and structures. It also helps you **identify players**
 from the clues a world keeps, and checks worlds for corruption. You get a fast 2D map, a 3D view
@@ -28,14 +28,14 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
   copy and paste. Big or little endian; gzip, zlib or uncompressed; Bedrock level.dat headers are kept.
 
 **World editing**
-- Open a world folder or a `.mcworld` directly. Strata works on its own copy and exports back to `.mcworld`.
+- Open a world folder or a `.mcworld` directly. StrataMC works on its own copy and exports back to `.mcworld`.
 - **2D map** of the whole world with levels of detail; worlds with about 190,000 chunks open and pan smoothly.
   - Block or biome colouring, grid, scale bar, measuring, Go to.
   - Spawn and player markers, with nearby players merged into numbered clusters.
 - **3D view**: fly around with real block textures. Place, break and pick blocks, see players and entities, and open anything's NBT with a click.
 - Selections: fill, replace, biome fill, copy/paste, delete chunks, find blocks, list entities.
 - **Structures**: export and import `.mcstructure` (Bedrock) and structure `.nbt` (Java) with rotation and mirroring.
-- **Undo / redo** for world edits; a backup before Strata first overwrites a file.
+- **Undo / redo** for world edits; a backup before StrataMC first overwrites a file.
 
 **World health check**
 - Scans every chunk, block, entity, player and record for corrupted or unusual data: broken chunks,
@@ -44,13 +44,13 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
 
 **Player identification**
 - Every player in one searchable list. Bedrock account-ID records are folded into their player.
-- **Investigate: "who is this player?"** Worlds never store gamertags, so Strata gathers the clues the
+- **Investigate: "who is this player?"** Worlds never store gamertags, so StrataMC gathers the clues the
   world does hold, on request, for one player at a time:
   - account IDs, last position, bed, game mode and level
   - every item they hold, including inside shulker boxes, each with a **Go** button that opens it in the
     inventory editor
   - books they carry, with their authors and the authors' Xbox account numbers (XUIDs)
-  - **who wrote which sign**: Bedrock signs keep their writer's XUID, so Strata links them to the names
+  - **who wrote which sign**: Bedrock signs keep their writer's XUID, so StrataMC links them to the names
     in books
   - signs near their base, pets they own, named mobs nearby, neighbours and scoreboard scores
   - the most telling findings are listed first
@@ -63,7 +63,7 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
   Prism, MultiMC, CurseForge, Modrinth, ATLauncher and GDLauncher launchers. A world opens as a safe copy, so
   the game's own save is never touched while you work.
 - **Export to Minecraft** puts your edited world back into the game, as a new world ("Strata-<name>") or by
-  replacing the save it came from. The old save is moved to Strata's backups first, and it refuses while
+  replacing the save it came from. The old save is moved to StrataMC's backups first, and it refuses while
   Minecraft is running.
 - Several worlds and NBT files open at once in tabs.
 
@@ -88,13 +88,13 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
 - Convert texture packs between Java and Bedrock, with a list of anything that didn't convert.
 - **Command builder:** ready-made commands for both editions (iron shops, kits, effects, titles,
   scoreboards…), copied or saved straight into your pack as functions.
-- Packs in Minecraft's folders are only read; Strata works on its own copies.
+- Packs in Minecraft's folders are only read; StrataMC works on its own copies.
 
 **Servers**
 - **Play on consoles:** show any Bedrock server under LAN Games on Xbox, PlayStation, Switch and phones on the
   same network, with no console setup.
-- **Host a server:** run a Bedrock or Java server you already have from Strata, with a live console, easy
-  settings, player lists and one-click world copy. Strata never downloads servers for you.
+- **Host a server:** run a Bedrock or Java server you already have from StrataMC, with a live console, easy
+  settings, player lists and one-click world copy. StrataMC never downloads servers for you.
 
 **Discord**
 - Rich Presence (Settings → Discord, on by default): shows "Editing a Minecraft world" on your Discord profile; the world name only if you allow it.
@@ -105,19 +105,19 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
 
 ## AI assistants (MCP and command line)
 
-Ask an AI assistant to find things in a world ("where are the elytras?", "who wrote the sign saying welcome?") and let Strata show them, or to build: houses, towers, command-block systems and shops, with undo.
+Ask an AI assistant to find things in a world ("where are the elytras?", "who wrote the sign saying welcome?") and let StrataMC show them, or to build: houses, towers, command-block systems and shops, with undo.
 
 - **Build with AI:** fills, hollow boxes and walls, spheres, domes, cylinders, cones, pyramids, clone/move with rotation, structure files (.nbt, .mcstructure, .schem), and a `build` tool that runs many steps as one undo. Command block chains, signs and filled chests in one call.
 - **Blueprints:** copy any build as compact text (`export_blueprint`) and place it anywhere (`place_blueprint`), turned or mirrored, Java or Bedrock.
 - **World analysis:** `world_overview`, top-down text maps, block statistics for whole areas, block finders with per-chunk counts, entity counts, scoreboards and build-vs-blueprint checks, all in short answers that save the assistant's usage.
 - **Raw NBT** for power users and AI: keys, paths, Bedrock database records and world files, with automatic backups.
-- **Packs:** assistants can list, read, create, convert and write packs and functions inside Strata's packs folder.
+- **Packs:** assistants can list, read, create, convert and write packs and functions inside StrataMC's packs folder.
 - **Guide:** the `help` tool (and the `strata://guide` resource) teaches assistants the tools and recipes.
 
 - **MCP server:** `strata.exe --mcp`. For Claude Code: `claude mcp add --scope user strata -- "C:\path\to\strata.exe" --mcp`. For Claude Desktop and other clients: `{"mcpServers":{"strata":{"command":"C:\\path\\to\\strata.exe","args":["--mcp"]}}}`. Settings → AI assistants has buttons that copy these.
 - **Command line:** `strata find-items --item elytra`, `strata find-signs --text welcome`, `strata list-players`, `strata investigate <player>`, `strata show --x 100 --z -20 --3d`, `strata call <tool> '<json>'`, `strata tools`, `strata help`. Add `--json` for structured output.
-- **Changing worlds (opt-in):** with Settings → AI assistants → "Let AI assistants change the open world" (off by default, needs the read switch), assistants can also `set_blocks` (up to 4,096 per call), `set_nbt` (player, level.dat or block entity, e.g. `Inventory[3].Count`), `give_item`, `remove_item` and `apply_health_fix`. Every change shows in the status bar and under "Recent AI changes"; block changes undo with Ctrl+Z, player and level.dat changes are backed up next to the world first. Changes go to Strata's copy and reach Minecraft only when you save and export. CLI: `strata set-blocks`, `set-nbt`, `give-item`, `remove-item`, `apply-health-fix`; `--world <folder> --allow-writes` edits a folder in place but never one of Minecraft's own save folders.
-- Read tools: with `--world <folder>` (or the `world` argument) a world is opened read-only, no setting needed. Without it they use the world open in Strata, which needs Settings → AI assistants → "Let AI assistants on this PC read the open world" (off by default). That link only listens on 127.0.0.1 and needs a secret token stored in `%LOCALAPPDATA%\Strata\mcp-link.json`.
+- **Changing worlds (opt-in):** with Settings → AI assistants → "Let AI assistants change the open world" (off by default, needs the read switch), assistants can also `set_blocks` (up to 4,096 per call), `set_nbt` (player, level.dat or block entity, e.g. `Inventory[3].Count`), `give_item`, `remove_item` and `apply_health_fix`. Every change shows in the status bar and under "Recent AI changes"; block changes undo with Ctrl+Z, player and level.dat changes are backed up next to the world first. Changes go to StrataMC's copy and reach Minecraft only when you save and export. CLI: `strata set-blocks`, `set-nbt`, `give-item`, `remove-item`, `apply-health-fix`; `--world <folder> --allow-writes` edits a folder in place but never one of Minecraft's own save folders.
+- Read tools: with `--world <folder>` (or the `world` argument) a world is opened read-only, no setting needed. Without it they use the world open in StrataMC, which needs Settings → AI assistants → "Let AI assistants on this PC read the open world" (off by default). That link only listens on 127.0.0.1 and needs a secret token stored in `%LOCALAPPDATA%\Strata\mcp-link.json`.
 - Privacy: world data you ask about (player names, XUIDs, positions, sign text, books) is sent to your AI assistant's provider. Only enable this for worlds you're allowed to share.
 
 ## Supported versions
@@ -132,9 +132,9 @@ Older and other editions are on the [roadmap](#roadmap).
 
 ## Account
 
-Strata needs a free **dnaie.com account**. You sign in once in your browser, and Strata remembers you for 30 days. That is the only requirement: no payment and no subscription. (Already have a Retesseo Loop account? You can pick it on the dnaie.com sign-in page.)
+StrataMC needs a free **dnaie.com account**. You sign in once in your browser, and StrataMC remembers you for 30 days. That is the only requirement: no payment and no subscription. (Already have a Retesseo Loop account? You can pick it on the dnaie.com sign-in page.)
 
-**Privacy:** Strata signs in only to check your account. Your worlds and files never leave your PC, and there is no tracking or telemetry.
+**Privacy:** StrataMC signs in only to check your account. Your worlds and files never leave your PC, and there is no tracking or telemetry.
 
 ## Download
 
@@ -144,26 +144,26 @@ Windows 10/11 (64-bit). Download `strata.exe` from the latest release and run it
 then run `./strata`, or `./install.sh` to add it to your apps menu. Settings and data live in
 `~/.local/share/strata`.
 
-**Android (advanced):** see [docs/BUILD-ANDROID.md](docs/BUILD-ANDROID.md) to run Strata in Termux, headless
+**Android (advanced):** see [docs/BUILD-ANDROID.md](docs/BUILD-ANDROID.md) to run StrataMC in Termux, headless
 for AI assistants or with a window through Termux:X11.
 The 3D view needs a GPU with DirectX 12 or Vulkan.
 
-Strata checks for updates on start. When a new version is out, it asks before updating, and checks the download's SHA-256 before switching over.
+StrataMC checks for updates on start. When a new version is out, it asks before updating, and checks the download's SHA-256 before switching over.
 
 Windows may warn that the publisher is unknown, because the app isn't code-signed yet. Each release
 lists the file's SHA-256 so you can check your download.
 
-**Always keep a backup of worlds you care about.** Strata never edits a `.mcworld` in place. It does
+**Always keep a backup of worlds you care about.** StrataMC never edits a `.mcworld` in place. It does
 edit world folders you open directly, so back those up first.
 
 ## Versioning
 
-Strata uses [Semantic Versioning](https://semver.org): `MAJOR.MINOR.PATCH`.
+StrataMC uses [Semantic Versioning](https://semver.org): `MAJOR.MINOR.PATCH`.
 
 - **While in beta (0.x):** a new MINOR version (0.2.0) adds features; a PATCH version (0.1.1) only fixes bugs.
 - **From 1.0.0:** a new MAJOR version is reserved for changes that could affect how your existing files are handled.
 - **Version and build:** each build shows its version and build stamp in **Help → About** and in the
-  sidebar, for example `Strata 0.1.0 beta (2026-12-11 · c297e91)`.
+  sidebar, for example `StrataMC 0.1.0 beta (2026-12-11 · c297e91)`.
 - **Changelog:** every release is listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Roadmap
@@ -178,13 +178,13 @@ Strata uses [Semantic Versioning](https://semver.org): `MAJOR.MINOR.PATCH`.
 
 ## Terms
 
-Strata is free to use. You may not sell it or redistribute modified copies. It is provided "as is",
+StrataMC is free to use. You may not sell it or redistribute modified copies. It is provided "as is",
 without warranty of any kind; use it at your own risk and keep backups.
 © 2026 JustSimplyDnaie. All rights reserved.
 
-Minecraft is a trademark of Mojang Synergies AB. Strata ships no Mojang assets.
+Minecraft is a trademark of Mojang Synergies AB. StrataMC ships no Mojang assets.
 
 The 3D view's default textures are **Pixel Perfection Chorus Edition** by XSSheep and contributors,
 licensed CC BY-SA 4.0 (https://github.com/Athemis/PixelPerfectionCE). They are downloaded
-separately and are not part of Strata. You can also use your own resource pack. See
-THIRD_PARTY_NOTICES.txt for the open-source libraries Strata uses.
+separately and are not part of StrataMC. You can also use your own resource pack. See
+THIRD_PARTY_NOTICES.txt for the open-source libraries StrataMC uses.
