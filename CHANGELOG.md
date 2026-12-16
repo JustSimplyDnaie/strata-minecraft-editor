@@ -3,6 +3,10 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.11.3] beta — 2026-12-16
+
+- Crash log: if StrataMC ever closes unexpectedly, what happened is written to `crash.log` (and on Windows `stderr.log`) in StrataMC's folder (`%LOCALAPPDATA%\Strata`). It stays on your PC; send it along when you report a crash.
+
 ## [0.11.2] beta — 2026-12-16
 
 - Renamed to **StrataMC** (window title, start screen, Discord Rich Presence, messages). Your settings, saved sign-in, packs and backups stay where they are, and the program file is still strata.exe.
