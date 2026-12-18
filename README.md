@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/stratamc-logo.png" alt="StrataMC logo" width="128" height="128"></p>
+
 # StrataMC by JustSimplyDnaie
 
 **The extremely powerful, all-in-one Minecraft NBT editor.**
