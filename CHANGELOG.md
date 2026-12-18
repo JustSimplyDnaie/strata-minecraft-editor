@@ -3,6 +3,24 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.12.0] beta — 2026-12-18
+
+**LAN relay: consoles can now join**
+- Consoles and phones on current Minecraft (1.26.70 and newer) can now join relayed servers from the LAN games list. StrataMC connects them to the server itself (a NetherNet bridge), so it works with normal servers such as Lifeboat and The Hive.
+- Clearer join messages: you'll see when the server is offline, when the device has a different Minecraft version than the server, or when the connection dropped.
+- GeyserMC's public test server is in the saved servers list, handy for checking the relay works.
+- "Allow in Windows Firewall" now also opens the ports consoles use to join (UDP 7551 and 19140-19155); you may be asked once more.
+
+**Android**
+- Section headers like Players and Global records open and close on the first tap anywhere on their row.
+- New "Get a world from Minecraft" guide with the ways to get a world off your phone (current Minecraft has no export button on Android), and you can now open a world folder directly.
+- StrataMC checks for free space before opening a world and tells you how much it needs.
+- New Storage page to see and delete StrataMC's world copies; copies unused for 14 days are cleaned up automatically (you can turn this off).
+- Opening a world no longer leaves an extra copy of the file behind, and zipped worlds unpack without freezing the app.
+
+**Other**
+- The startup animation now shows "by JustSimplyDnaie" under the name.
+
 ## [0.11.5] beta — 2026-12-18
 
 - New StrataMC logo: a stack of world layers with a copper top and signal waves above it (editing plus LAN relay and servers). It's the app, taskbar and exe icon, and on Discord.
