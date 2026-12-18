@@ -3,6 +3,11 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.11.5] beta — 2026-12-18
+
+- New StrataMC logo: a stack of world layers with a copper top and signal waves above it (editing plus LAN relay and servers). It's the app, taskbar and exe icon, and on Discord.
+- A short startup animation (about 2 seconds): the layers stack up, the signal draws out and the name appears. Click or press a key to skip it; Settings > Appearance > Reduce motion turns it off.
+
 ## [0.11.4] beta — 2026-12-16
 
 - Packs: a new "This world's packs" tab lists the packs of every open world. Bedrock shows applied, embedded and missing behaviour and resource packs (Marketplace, world template or custom); Java shows datapacks (enabled, disabled or missing) and resources.zip. Open them read-only, copy them to My packs or export them; for worlds not opened read-only you can also apply, unapply, add from My packs or remove, with a backup first. Adding a behaviour pack to a Bedrock world warns that achievements turn off.
