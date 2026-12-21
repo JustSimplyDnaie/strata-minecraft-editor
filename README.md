@@ -98,7 +98,7 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
 **Servers**
 - **Play on consoles:** show any Bedrock server in the LAN games list on Xbox, PlayStation, Switch and phones
   on the same network, and join it: StrataMC bridges current Minecraft (NetherNet) to normal servers such as
-  Lifeboat and The Hive. Also on Android, like MC LAN Proxy.
+  Lifeboat and The Hive.
 - **Host a server:** run a Bedrock or Java server you already have from StrataMC, with a live console, easy
   settings, player lists and one-click world copy. StrataMC never downloads servers for you.
 
@@ -150,8 +150,6 @@ Windows 10/11 (64-bit). Download `strata.exe` from the latest release and run it
 then run `./strata`, or `./install.sh` to add it to your apps menu. Settings and data live in
 `~/.local/share/strata`.
 
-**Android (advanced):** see [docs/BUILD-ANDROID.md](docs/BUILD-ANDROID.md) to run StrataMC in Termux, headless
-for AI assistants or with a window through Termux:X11.
 The 3D view needs a GPU with DirectX 12 or Vulkan.
 
 StrataMC checks for updates on start. When a new version is out, it asks before updating, and checks the download's SHA-256 before switching over.

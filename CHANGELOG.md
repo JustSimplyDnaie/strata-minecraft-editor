@@ -28,13 +28,6 @@ While Strata is in beta (0.x), a MINOR version adds features and a PATCH version
 - GeyserMC's public test server is in the saved servers list, handy for checking the relay works.
 - "Allow in Windows Firewall" now also opens the ports consoles use to join (UDP 7551 and 19140-19155); you may be asked once more.
 
-**Android**
-- Section headers like Players and Global records open and close on the first tap anywhere on their row.
-- New "Get a world from Minecraft" guide with the ways to get a world off your phone (current Minecraft has no export button on Android), and you can now open a world folder directly.
-- StrataMC checks for free space before opening a world and tells you how much it needs.
-- New Storage page to see and delete StrataMC's world copies; copies unused for 14 days are cleaned up automatically (you can turn this off).
-- Opening a world no longer leaves an extra copy of the file behind, and zipped worlds unpack without freezing the app.
-
 **Other**
 - The startup animation now shows "by JustSimplyDnaie" under the name.
 
@@ -48,7 +41,7 @@ While Strata is in beta (0.x), a MINOR version adds features and a PATCH version
 - Packs: a new "This world's packs" tab lists the packs of every open world. Bedrock shows applied, embedded and missing behaviour and resource packs (Marketplace, world template or custom); Java shows datapacks (enabled, disabled or missing) and resources.zip. Open them read-only, copy them to My packs or export them; for worlds not opened read-only you can also apply, unapply, add from My packs or remove, with a backup first. Adding a behaviour pack to a Bedrock world warns that achievements turn off.
 - The start screen has a small, closable card for dnAI-e, JustSimplyDnaie's own AI assistant (on Windows it links to dnAI-e for Windows, elsewhere to the web app). StrataMC still works with any MCP assistant.
 - LAN relay: current Minecraft (26.x) finds LAN games a new way (NetherNet discovery on UDP 7551) instead of the old pings on 19132, so the relay never showed up. StrataMC now answers both, so the relayed server appears in the LAN list (Worlds or Friends tab). Joining goes through the server's own NetherNet join service; servers that need the player's own sign-in for that (such as Lifeboat) still refuse relayed joins, and StrataMC says so. A full NetherNet bridge for those is being worked on.
-- LAN relay, new on Windows, Linux and Android: a live checklist (relay running, Minecraft found it, you joined), connection check with latency, "Check my setup" (firewall, network type, port, server reachable; on Android notifications and battery), a warning with an "Allow in Windows Firewall" button when no LAN searches arrive (now covers UDP 19132, 19133 and 7551), the "Alternative connection fix" per server, favourites and recent servers, Android's Background restrictions shortcut and a short setup guide. Server messages show without colour codes or characters the font can't draw.
+- LAN relay, new: a live checklist (relay running, Minecraft found it, you joined), connection check with latency, "Check my setup" (firewall, network type, port, server reachable), a warning with an "Allow in Windows Firewall" button when no LAN searches arrive (now covers UDP 19132, 19133 and 7551), the "Alternative connection fix" per server, favourites and recent servers, and a short setup guide. Server messages show without colour codes or characters the font can't draw.
 
 ## [0.11.3] beta — 2026-12-16
 
@@ -87,10 +80,9 @@ While Strata is in beta (0.x), a MINOR version adds features and a PATCH version
 - LAN forwarding: make a remote Bedrock server show under Friends > LAN Games on Xbox, PlayStation, Switch and phones on your network. Saved server list with start/stop, online status, players and connected devices. Design follows phantom by Justin Head (MIT); credited in THIRD_PARTY_NOTICES.txt.
 - Host a Bedrock Dedicated Server or Java server you already have (one at a time): start/stop, live console and commands, server.properties as a form or text, allow list and operators, and copying a world into it (the original is never moved or changed). Strata never downloads servers for you. Running servers stop cleanly when Strata closes.
 
-**Linux and Android**
+**Linux**
 - Strata runs on Linux: x86_64 and ARM (aarch64) downloads with a menu entry, icon and install script. It finds worlds from the Minecraft launcher, Prism, MultiMC, ATLauncher, Modrinth, Flatpak installs, and Bedrock through mcpelauncher. Settings and data live in `~/.local/share/strata`.
 - Updates on Linux download the right Linux version, check it and swap it in.
-- New guide for Android phones (docs/BUILD-ANDROID.md): run Strata in Termux, headless for AI assistants or with a window through Termux:X11.
 
 **Other**
 - Discord Rich Presence is now on by default (the world name still only shows if you allow it). Discord is also found when installed as a Flatpak or Snap on Linux.
