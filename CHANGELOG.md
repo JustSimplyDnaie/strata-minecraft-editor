@@ -3,6 +3,23 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.13.0] beta — 2026-12-21
+
+**Pack editor**
+- Make new files, add pictures and sounds from your PC, rename or move files, and delete them. Deleted files and packs can be brought back with Undo, and stay in StrataMC's trash for 30 days.
+- **Install to Minecraft:** one click copies a resource or behaviour pack into Minecraft (Java, Bedrock or Bedrock Preview). Click it again after changes to update that copy; the older one is kept in the trash.
+- Java packs for Minecraft 1.21.9 up to 26.4: new packs use the new pack format, and you can choose the oldest and newest version a pack works with. Older packs are read and saved the way their version expects.
+- Packs converted from Bedrock to Java now work from 1.20.3 up to the newest version.
+- .tga textures show a preview.
+- Fix: choosing another file or pack threw away unsaved text without asking. StrataMC now asks first, also when you quit.
+- Fix: Ctrl+S on the Packs page saves the pack file you're editing.
+- Fix: saving a Java pack's details no longer drops the colours from a styled description.
+- AI assistants (with changes allowed) can also rename and delete files in StrataMC's own packs.
+
+**Other**
+- Linux: your saved sign-in can only be read by your own user account on the computer.
+- Global records and Files rows take a click anywhere on the row, and the tabs' close button is easier to hit.
+
 ## [0.12.0] beta — 2026-12-18
 
 **LAN relay: consoles can now join**

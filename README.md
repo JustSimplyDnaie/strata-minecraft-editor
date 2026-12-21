@@ -87,6 +87,8 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
 **Packs**
 - Create and edit Bedrock resource and behaviour packs, Java resource packs and datapacks: details, files,
   texture previews and JSON with error checking. Import and export .mcpack, .mcaddon and .zip.
+- Add, rename and delete files with undo, and **install a pack into Minecraft** with one click.
+- Java packs up to Minecraft 26.4, with the oldest and newest version you choose.
 - Convert texture packs between Java and Bedrock, with a list of anything that didn't convert.
 - **Command builder:** ready-made commands for both editions (iron shops, kits, effects, titles,
   scoreboards…), copied or saved straight into your pack as functions.
