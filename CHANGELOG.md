@@ -3,6 +3,11 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.13.1] beta — 2026-12-21
+
+- **Apply profile from…** backs the player up to a folder next to the world before replacing their items, like Transfer player already did. The window says so.
+- Fix: the Transfer player window and the Cheats summary showed an empty box in place of an arrow.
+
 ## [0.13.0] beta — 2026-12-21
 
 **Pack editor**
