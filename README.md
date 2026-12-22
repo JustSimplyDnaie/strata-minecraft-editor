@@ -96,9 +96,9 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 - Packs in Minecraft's folders are only read; StrataMC works on its own copies.
 
 **Servers**
-- **Play on consoles:** show any Bedrock server in the LAN games list on Xbox, PlayStation, Switch and phones
-  on the same network, and join it: StrataMC bridges current Minecraft (NetherNet) to normal servers such as
-  Lifeboat and The Hive.
+- **LAN relay for consoles (experimental):** show a Bedrock server in the LAN games list of consoles and phones
+  on the same network. The server showing up is confirmed on a PlayStation 5. Joining is built in (StrataMC
+  bridges current Minecraft's NetherNet to normal servers), but hasn't been confirmed on a real console yet.
 - **Host a server:** run a Bedrock or Java server you already have from StrataMC, with a live console, easy
   settings, player lists and one-click world copy. StrataMC never downloads servers for you.
 

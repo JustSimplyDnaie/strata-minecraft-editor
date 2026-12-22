@@ -49,8 +49,8 @@ While Strata is in beta (0.x), a MINOR version adds features and a PATCH version
 
 ## [0.12.0] beta — 2026-12-18
 
-**LAN relay: consoles can now join**
-- Consoles and phones on current Minecraft (1.26.70 and newer) can now join relayed servers from the LAN games list. StrataMC connects them to the server itself (a NetherNet bridge), so it works with normal servers such as Lifeboat and The Hive.
+**LAN relay: joining from consoles (experimental)**
+- Added a way for consoles and phones on current Minecraft (1.26.70 and newer) to join relayed servers from the LAN games list: StrataMC connects them to the server itself (a NetherNet bridge). Joining hasn't been confirmed on a real console yet.
 - Clearer join messages: you'll see when the server is offline, when the device has a different Minecraft version than the server, or when the connection dropped.
 - GeyserMC's public test server is in the saved servers list, handy for checking the relay works.
 - "Allow in Windows Firewall" now also opens the ports consoles use to join (UDP 7551 and 19140-19155); you may be asked once more.
