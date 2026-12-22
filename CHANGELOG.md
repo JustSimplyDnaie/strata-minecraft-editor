@@ -3,6 +3,28 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.14.0] beta — 2026-12-22
+
+**StrataMC for Android (first public version)**
+- For phones and tablets with Android 8 or newer and a 64-bit ARM chip. Get `strata-android-arm64.apk` from the release page.
+- Open Bedrock .mcworld files, zipped Java worlds and NBT files: 2D map, players and their inventories, level.dat, Investigate, World health and Cheats, resource and behaviour packs. Export back to Minecraft, share the file or save it.
+- LAN relay: shows a Bedrock server in the LAN games list of devices on your Wi-Fi.
+- Sign in with your free dnaie.com account in your browser, then return to the app. It never sees your password.
+- "Your worlds" on the start screen carries on with a world you opened before. Opening the same file again uses that copy too.
+- World copies stay until you delete them. Only old exports are cleaned up by themselves.
+- Tells you when a new version is out.
+- Pictures of items in inventories work without a download.
+- A Save button at the top appears as soon as you change something.
+- Not on Android: the 3D view, hosting a server, AI assistants, Discord and preferences sync.
+- The LAN relay is experimental on phones: servers show in the LAN list, but joining from a console through the phone hasn't been confirmed yet.
+- Had an earlier test build of StrataMC on your phone? Export your worlds from it, then uninstall it before installing this version. Uninstalling deletes the worlds in the app.
+
+**All versions**
+- **Java worlds can be exported** as a .zip with the world in one folder, ready for Minecraft's saves folder. Export only worked for Bedrock worlds before.
+- The item field in inventories suggests every vanilla item (tools, food, armour, spawn eggs...), not only blocks.
+- Inventories show pictures of chests and shulker boxes instead of their names.
+- 3D view: the outline around a highlighted player no longer shows a solid shape beside the item in their hand.
+
 ## [0.13.1] beta — 2026-12-21
 
 - **Apply profile from…** backs the player up to a folder next to the world before replacing their items, like Transfer player already did. The window says so.

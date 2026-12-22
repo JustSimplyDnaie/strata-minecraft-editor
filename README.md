@@ -8,7 +8,7 @@ StrataMC opens Java and Bedrock worlds of any size, from a fresh survival world 
 server, and lets you see and change everything inside them: every NBT value, every player and their
 inventory, blocks, biomes, entities, block entities and structures. It also helps you **identify players**
 from the clues a world keeps, and checks worlds for corruption. You get a fast 2D map, a 3D view
-and undo for world edits. It is one desktop app, with no Java runtime or Python needed.
+and undo for world edits. It is one app for Windows, Linux and Android, with no Java runtime or Python needed.
 
 > NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
@@ -30,7 +30,7 @@ and undo for world edits. It is one desktop app, with no Java runtime or Python 
   copy and paste. Big or little endian; gzip, zlib or uncompressed; Bedrock level.dat headers are kept.
 
 **World editing**
-- Open a world folder or a `.mcworld` directly. StrataMC works on its own copy and exports back to `.mcworld`.
+- Open a world folder or a `.mcworld` directly. StrataMC works on its own copy of a `.mcworld`. Bedrock worlds export as `.mcworld`, Java worlds as a `.zip` for your saves folder.
 - **2D map** of the whole world with levels of detail; worlds with about 190,000 chunks open and pan smoothly.
   - Block or biome colouring, grid, scale bar, measuring, Go to.
   - Spawn and player markers, with nearby players merged into numbered clusters.
@@ -140,7 +140,7 @@ Older and other editions are on the [roadmap](#roadmap).
 
 StrataMC needs a free **dnaie.com account**. You sign in once in your browser, and StrataMC remembers you for 30 days. That is the only requirement: no payment and no subscription. (Already have a Retesseo Loop account? You can pick it on the dnaie.com sign-in page.)
 
-**Privacy:** StrataMC signs in only to check your account. Your worlds and files never leave your PC, and there is no tracking or telemetry.
+**Privacy:** StrataMC signs in only to check your account. Your worlds and files never leave your device unless you share them, and there is no tracking or telemetry.
 
 ## Download
 
@@ -149,6 +149,19 @@ Windows 10/11 (64-bit). Download `strata.exe` from the latest release and run it
 **Linux:** download `strata-linux-x86_64.tar.gz` (or `strata-linux-aarch64.tar.gz` for ARM), unpack it,
 then run `./strata`, or `./install.sh` to add it to your apps menu. Settings and data live in
 `~/.local/share/strata`.
+
+**Android:** 8.0 or newer on a 64-bit ARM phone or tablet. Download `strata-android-arm64.apk` from the latest
+release and open it; Android asks you to allow installs from your browser the first time. The phone app has the
+2D map, players and inventories, NBT editing, world checks, packs and the LAN relay. It doesn't have the 3D view,
+server hosting, AI assistants, Discord or preferences sync. Minecraft on Android hides its worlds from other apps:
+**Get a world from Minecraft** in the app shows the ways to get one out. The LAN relay is experimental on phones:
+joining from a console through the phone hasn't been confirmed yet.
+
+To check the download, compare its SHA-256 with `strata-android-arm64.apk.sha256` on the release page: on a computer,
+`Get-FileHash strata-android-arm64.apk` (Windows PowerShell) or `sha256sum strata-android-arm64.apk` (Linux).
+
+If you had an earlier test build of StrataMC on your phone, export your worlds from it and uninstall it first.
+Uninstalling deletes the worlds in the app.
 
 The 3D view needs a GPU with DirectX 12 or Vulkan.
 

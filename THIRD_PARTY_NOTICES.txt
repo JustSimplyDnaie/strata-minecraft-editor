@@ -12,6 +12,10 @@ Textures (not part of Strata; downloaded separately on request): Pixel Perfectio
 Edition by XSSheep and contributors, licensed CC BY-SA 4.0,
 https://github.com/Athemis/PixelPerfectionCE
 
+The Android app includes a subset of that pack (item, block, shulker box and chest textures, models and
+block states). The files are unchanged; the pack's licence and a note of what was left out are inside it.
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
 LAN forwarding (Servers page): Strata's own Rust code follows the design of phantom by
 Justin Head (no code copied), MIT licence, Copyright (c) 2018 Justin Head,
 https://github.com/jhead/phantom . The MIT licence text is included below.
@@ -19951,3 +19955,31 @@ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
 LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+==============================================================================
+ANDROID APP: ADDITIONAL LIBRARIES (0.14.0)
+==============================================================================
+android-activity 0.6.1  —  MIT OR Apache-2.0  —  https://github.com/rust-mobile/android-activity
+android-properties 0.2.2  —  MIT  —  https://github.com/miklelappo/android-properties
+android_system_properties 0.1.7  —  MIT OR Apache-2.0  —  https://github.com/nical/android_system_properties
+cesu8 1.1.0  —  Apache-2.0/MIT  —  https://github.com/emk/cesu8-rs
+dlib 0.5.3  —  MIT  —  https://github.com/elinorbgr/dlib
+is-docker 0.2.0  —  MIT  —  https://github.com/TheLarkInn/is-docker
+is-wsl 0.4.0  —  MIT  —  https://github.com/TheLarkInn/is-wsl
+jni 0.21.1  —  MIT/Apache-2.0  —  https://github.com/jni-rs/jni-rs
+jni 0.22.4  —  MIT OR Apache-2.0  —  https://github.com/jni-rs/jni-rs
+jni-macros 0.22.4  —  MIT OR Apache-2.0  —  https://github.com/jni-rs/jni-rs
+jni-sys 0.3.1  —  MIT OR Apache-2.0  —  https://github.com/jni-rs/jni-sys
+jni-sys 0.4.1  —  MIT OR Apache-2.0  —  https://github.com/jni-rs/jni-sys
+jni-sys-macros 0.4.1  —  MIT OR Apache-2.0  —  https://github.com/jni-rs/jni-sys
+ndk 0.9.0  —  MIT OR Apache-2.0  —  https://github.com/rust-mobile/ndk
+ndk-context 0.1.1  —  MIT OR Apache-2.0  —  https://github.com/rust-windowing/android-ndk-rs
+ndk-sys 0.6.0+11769913  —  MIT OR Apache-2.0  —  https://github.com/rust-mobile/ndk
+num_enum 0.7.6  —  BSD-3-Clause OR MIT OR Apache-2.0  —  https://github.com/illicitonion/num_enum
+num_enum_derive 0.7.6  —  BSD-3-Clause OR MIT OR Apache-2.0  —  https://github.com/illicitonion/num_enum
+proc-macro-crate 3.5.0  —  MIT OR Apache-2.0  —  https://github.com/bkchr/proc-macro-crate
+roxmltree 0.21.2  —  MIT OR Apache-2.0  —  https://github.com/RazrFalcon/roxmltree
+simd_cesu8 1.2.1  —  Apache-2.0 OR MIT  —  https://github.com/seancroach/simd_cesu8
+simdutf8 0.1.5  —  MIT OR Apache-2.0  —  https://github.com/rusticstuff/simdutf8
+toml_edit 0.25.21+spec-1.1.0  —  MIT OR Apache-2.0  —  https://github.com/toml-rs/toml
+wayland-sys 0.31.11  —  MIT  —  https://github.com/smithay/wayland-rs
