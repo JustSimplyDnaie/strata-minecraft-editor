@@ -100,10 +100,9 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 - Packs in Minecraft's folders are only read; StrataMC works on its own copies.
 
 **Servers**
-- **LAN relay, for every Bedrock platform:** show a Bedrock server in the LAN games list of the devices on your
-  network, and join it from there. Works on PlayStation, Xbox, Nintendo Switch, Android, iPhone, iPad and Windows,
-  with the PC or the Android app as the relay. StrataMC lets the device in and sends it on; after that it plays on
-  the server directly.
+- **LAN relay for Minecraft Bedrock:** show a Bedrock server in the LAN games list of the devices on your
+  network, and join it from there, with the PC or the Android app as the relay. StrataMC lets the device in and
+  sends it on; after that it plays on the server directly. Tested on iPhone, Android, PC and PlayStation.
 - **Host a server:** run a Bedrock or Java server you already have from StrataMC, with a live console, easy
   settings, player lists and one-click world copy. StrataMC never downloads servers for you.
 
@@ -161,7 +160,7 @@ own interface, made for touch: the 2D map with area selection, players and inven
 world checks and the LAN relay. Tablets get the PC layout. Android doesn't have the 3D view, server hosting, AI
 assistants, Discord or preferences sync, and phones don't have the pack editor. Minecraft on Android hides its worlds from other apps:
 **Get a world from Minecraft** in the app shows the ways to get one out. The LAN relay
-in the app works with Minecraft Bedrock on every platform.
+in the app works with Minecraft Bedrock (tested on iPhone, Android, PC and PlayStation).
 
 To check the download, compare its SHA-256 with `strata-android-arm64.apk.sha256` on the release page: on a computer,
 `Get-FileHash strata-android-arm64.apk` (Windows PowerShell) or `sha256sum strata-android-arm64.apk` (Linux).
