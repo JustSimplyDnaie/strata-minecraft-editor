@@ -151,9 +151,10 @@ then run `./strata`, or `./install.sh` to add it to your apps menu. Settings and
 `~/.local/share/strata`.
 
 **Android:** 8.0 or newer on a 64-bit ARM phone or tablet. Download `strata-android-arm64.apk` from the latest
-release and open it; Android asks you to allow installs from your browser the first time. The phone app has the
-2D map, players and inventories, NBT editing, world checks, packs and the LAN relay. It doesn't have the 3D view,
-server hosting, AI assistants, Discord or preferences sync. Minecraft on Android hides its worlds from other apps:
+release and open it; Android asks you to allow installs from your browser the first time. The phone app has its
+own interface, made for touch: the 2D map with area selection, players and inventories, world settings, NBT editing,
+world checks and the LAN relay. Tablets get the PC layout. Android doesn't have the 3D view, server hosting, AI
+assistants, Discord or preferences sync, and phones don't have the pack editor. Minecraft on Android hides its worlds from other apps:
 **Get a world from Minecraft** in the app shows the ways to get one out. The LAN relay is experimental on phones:
 joining from a console through the phone hasn't been confirmed yet.
 

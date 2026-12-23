@@ -3,11 +3,28 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.15.0] beta — 2026-12-23
+
+**StrataMC for Android has its own interface**
+- Made for a phone instead of shrinking the PC layout: a bar at the bottom for getting around, big rows and switches, and panels that slide up from the bottom. Back always goes one step up.
+- **Worlds**: what's open, your worlds, and one button to open another.
+- **Map** fills the screen. Dimension, layers, Go to and area selection are buttons on the map. Tap a player to see who it is and open them.
+- **Select an area by dragging** (new on phones), then fill, replace, set the biome, find blocks, list mobs and chests, copy and paste, or delete.
+- **Players** is a list with where each one was, how many items they carry, and search.
+- **Editing a player or the world settings** has tabs (Inventory, Status, Position, Game rules...) instead of one long page. Inventory slots are bigger, and tapping one opens it at the bottom of the screen.
+- Choosing an item or block: the suggestions no longer hide behind the keyboard.
+- Works in landscape too, with the bar on the side.
+- Fix: saving a player, a structure or an NBT file you opened now asks where the file should go. On phones, saving players and structures did nothing before.
+
+**LAN relay**
+- New way in for Minecraft 1.26.70: StrataMC lets the device in and sends it on to the server, where it signs in and plays directly. Passing the game through didn't work with servers that encrypt it, which most do. It works in our tests with a Bedrock client; joining from a real console isn't confirmed yet.
+- The relay tells you when a device came in without a Microsoft account, and what to do about it.
+
 ## [0.14.0] beta — 2026-12-22
 
 **StrataMC for Android (first public version)**
 - For phones and tablets with Android 8 or newer and a 64-bit ARM chip. Get `strata-android-arm64.apk` from the release page.
-- Open Bedrock .mcworld files, zipped Java worlds and NBT files: 2D map, players and their inventories, level.dat, Investigate, World health and Cheats, resource and behaviour packs. Export back to Minecraft, share the file or save it.
+- Open Bedrock .mcworld files, zipped Java worlds and NBT files: 2D map, players and their inventories, level.dat, Investigate, World health and Cheats. Export back to Minecraft, share the file or save it.
 - LAN relay: shows a Bedrock server in the LAN games list of devices on your Wi-Fi.
 - Sign in with your free dnaie.com account in your browser, then return to the app. It never sees your password.
 - "Your worlds" on the start screen carries on with a world you opened before. Opening the same file again uses that copy too.
