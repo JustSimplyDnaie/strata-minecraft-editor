@@ -38,7 +38,7 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 - **2D map** of the whole world with levels of detail; worlds with about 190,000 chunks open and pan smoothly.
   - Block or biome colouring, grid, scale bar, measuring, Go to.
   - Spawn and player markers, with nearby players merged into numbered clusters.
-- **3D view**: fly around with real block textures. Place, break and pick blocks, see players and entities, and open chests, signs and mobs with a click.
+- **3D view**: fly around with real block shapes and textures, on a PC or a phone. Place, break and pick blocks, see players and entities, and open chests, signs and mobs with a click. Hide everything above a height to look inside houses and caves, and save what you see as a picture.
 - Selections: fill, replace, biome fill, copy/paste, delete chunks, find blocks, list entities.
 - **Structures**: export and import `.mcstructure` (Bedrock) and structure `.nbt` (Java) with rotation and mirroring.
 - **Undo / redo** for world edits; a backup before StrataMC first overwrites a file.
@@ -157,7 +157,7 @@ then run `./strata`, or `./install.sh` to add it to your apps menu. Settings and
 **Android:** 8.0 or newer on a 64-bit ARM phone or tablet. Download `strata-android-arm64.apk` from the latest
 release and open it; Android asks you to allow installs from your browser the first time. The phone app has its
 own interface, made for touch: the 2D map with area selection, players and inventories, world settings, NBT editing,
-world checks and the LAN relay. Tablets get the PC layout. Android doesn't have the 3D view, server hosting, AI
+world checks and the LAN relay. Tablets get the PC layout. Android doesn't have placing blocks in 3D, server hosting, AI
 assistants, Discord or preferences sync, and phones don't have the pack editor. Minecraft on Android hides its worlds from other apps:
 **Get a world from Minecraft** in the app shows the ways to get one out. The LAN relay
 in the app works with Minecraft Bedrock (tested on iPhone, Android, PC and PlayStation).

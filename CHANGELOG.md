@@ -3,6 +3,25 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.19.0] beta — 2026-12-23
+
+**3D view: blocks look like themselves**
+- Stairs (with their corners), slabs, fences, walls, gates, doors, trapdoors, glass panes, ladders, vines, rails, buttons, torches, lanterns, chains, chests, anvils, carpets, snow layers and many more have their real shape. They used to be drawn as full cubes.
+- Logs, furnaces, barrels and other blocks face the way they were placed. Crops show how far they've grown, and tall plants have their upper half.
+- Water has a proper surface that slopes where it flows, and shows inside waterlogged blocks. Stained glass, ice and slime are see-through.
+- **Look inside** hides everything above a height you choose, to see into houses and caves. The world itself isn't changed.
+- **Save a picture** of the view as a PNG.
+- Smoother edges, a proper sky, and dark skies in the Nether and the End.
+- Blocks you place turn like in the game: stairs and gates away from you, logs along the side you clicked, slabs in the upper or lower half, torches on walls.
+- Pointing at a block outlines its real shape, and you can click past a fence or through an open doorway.
+
+**Android**
+- **The 3D view is on phones too**: tap the cube on the map. A stick to move, buttons for up and down, drag to look around, pinch to move closer, and tap a chest to open it.
+
+**Fixes**
+- Building with an AI assistant in a Bedrock world put wall torches on the wrong side.
+- Copying doors from newer Bedrock worlds to Java states turned them a quarter.
+
 ## [0.18.1] beta — 2026-12-23
 
 - The dnAI-e card on the start page has a **Set up MCP** button that opens the settings for connecting an AI assistant.
