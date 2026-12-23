@@ -3,6 +3,21 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.18.0] beta — 2026-12-23
+
+**A simpler Simple mode**
+- Bigger buttons and text, and each thing in one place: Map, Players, World settings, Put into Minecraft, Other worlds, Packs and Servers, all in the sidebar.
+- The start page is your worlds: the ones you had open first, then Minecraft's own.
+- The map has a few big buttons. The grid, biomes, coordinates, textures and the like are under **More options**.
+- A player opens with their inventory, then game mode, health, food and level. The rest is in Advanced mode.
+- Double-click a spot on the map for a plain list of its chests, signs and mobs.
+- Servers: a big Start button and what to do next, without ports and addresses.
+- Advanced mode still has everything. Switch at the top right.
+
+**Android**
+- The relay says "Your Bedrock device found it", like the PC app.
+- A player's page has fewer technical values, unless Advanced mode is on.
+
 ## [0.17.1] beta — 2026-12-23
 
 - The LAN relay works with Minecraft Bedrock on every platform: PlayStation, Xbox, Nintendo Switch, Android, iPhone, iPad and Windows.
