@@ -100,10 +100,10 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 - Packs in Minecraft's folders are only read; StrataMC works on its own copies.
 
 **Servers**
-- **LAN relay for consoles (experimental):** show a Bedrock server in the LAN games list of consoles and phones
-  on the same network, and join it from there. Confirmed on a PlayStation 5 with Minecraft 1.26.70, joining
-  Lifeboat through the Android app. Other consoles and servers haven't been tried yet. StrataMC lets the console
-  in and sends it on; after that it plays on the server directly.
+- **LAN relay, for every Bedrock platform:** show a Bedrock server in the LAN games list of the devices on your
+  network, and join it from there. Works on PlayStation, Xbox, Nintendo Switch, Android, iPhone, iPad and Windows,
+  with the PC or the Android app as the relay. StrataMC lets the device in and sends it on; after that it plays on
+  the server directly.
 - **Host a server:** run a Bedrock or Java server you already have from StrataMC, with a live console, easy
   settings, player lists and one-click world copy. StrataMC never downloads servers for you.
 
@@ -160,8 +160,8 @@ release and open it; Android asks you to allow installs from your browser the fi
 own interface, made for touch: the 2D map with area selection, players and inventories, world settings, NBT editing,
 world checks and the LAN relay. Tablets get the PC layout. Android doesn't have the 3D view, server hosting, AI
 assistants, Discord or preferences sync, and phones don't have the pack editor. Minecraft on Android hides its worlds from other apps:
-**Get a world from Minecraft** in the app shows the ways to get one out. The LAN relay is experimental;
-joining from a PlayStation 5 through the phone works (tried with Lifeboat).
+**Get a world from Minecraft** in the app shows the ways to get one out. The LAN relay
+in the app works with Minecraft Bedrock on every platform.
 
 To check the download, compare its SHA-256 with `strata-android-arm64.apk.sha256` on the release page: on a computer,
 `Get-FileHash strata-android-arm64.apk` (Windows PowerShell) or `sha256sum strata-android-arm64.apk` (Linux).

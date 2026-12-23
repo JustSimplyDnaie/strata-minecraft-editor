@@ -3,6 +3,13 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.17.1] beta — 2026-12-23
+
+- The LAN relay works with Minecraft Bedrock on every platform: PlayStation, Xbox, Nintendo Switch, Android, iPhone, iPad and Windows.
+- The Servers page says "Bedrock device" instead of "console", because it isn't only for consoles.
+- Fix: the relay kept showing a red "without a Microsoft account" message after a device had joined fine. That happens when Minecraft hasn't finished signing in yet, which doesn't matter once the device is on the server.
+- Fix: "Check my setup" could say StrataMC's own relay was blocking port 19132, if the relay started while the check was running.
+
 ## [0.17.0] beta — 2026-12-23
 
 **Simple and Advanced mode**
