@@ -3,6 +3,21 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.17.0] beta — 2026-12-23
+
+**Simple and Advanced mode**
+- StrataMC starts in **Simple** mode: the map and 3D view, players, inventories and world settings, without the raw data (NBT) behind them. Technical fields, database records and file formats are hidden too.
+- **Advanced** mode has everything as before. Switch at the top right on a PC, or under More on a phone. StrataMC remembers your choice.
+- Data that has no simple view says so, with a button that shows it in Advanced mode.
+- In Simple mode, double-clicking a spot on the map lists its chests, signs and mobs.
+
+**Easier to use on a PC**
+- The start screen lists your Minecraft worlds. Click one to open a copy; the real one stays as it is.
+- **Save**, **Undo** and **Redo** buttons above what you're editing. Before, saving was only in the File menu or Ctrl+S.
+- Settings and your account are always in view at the bottom of the sidebar. In a small window they were cut off. Switch account and Sign out are behind your name.
+- Updating checks that the new version starts before it replaces the old one. Windows (Smart App Control) can block a version that's only just out; StrataMC then keeps the one you have and says so.
+- Fix: "Find in NBT" did nothing while the form was showing. It opens the raw view now.
+
 ## [0.16.1] beta — 2026-12-23
 
 - Fix: on a small screen, the window opened partly off the edge the first time. It now fits the screen.

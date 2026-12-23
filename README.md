@@ -16,6 +16,10 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 
 ## What it does
 
+**Simple or Advanced, your choice**
+- **Simple** (the default) shows the map, 3D view, players, inventories and world settings, and leaves out the raw data.
+- **Advanced** adds the raw NBT tree, database records, every technical field and loose NBT files. Switch at the top right, or under More on a phone.
+
 **NBT editing, made friendly**
 - Every NBT file and every NBT record inside a world: level.dat, players, chunks, entities, block
   entities, global records (scoreboard, maps, villages, portals…), loose `.dat` / `.nbt` /
@@ -26,7 +30,7 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
   signs and spawners get their own forms.
 - Every other field is **grouped by category** (Identity, Health & combat, Position & movement,
   Inventory & items…), each collapsible and searchable.
-- The **raw NBT tree** is one click away: add, rename, delete and reorder tags, edit as SNBT, search,
+- The **raw NBT tree** is one click away in Advanced mode: add, rename, delete and reorder tags, edit as SNBT, search,
   copy and paste. Big or little endian; gzip, zlib or uncompressed; Bedrock level.dat headers are kept.
 
 **World editing**
@@ -34,7 +38,7 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 - **2D map** of the whole world with levels of detail; worlds with about 190,000 chunks open and pan smoothly.
   - Block or biome colouring, grid, scale bar, measuring, Go to.
   - Spawn and player markers, with nearby players merged into numbered clusters.
-- **3D view**: fly around with real block textures. Place, break and pick blocks, see players and entities, and open anything's NBT with a click.
+- **3D view**: fly around with real block textures. Place, break and pick blocks, see players and entities, and open chests, signs and mobs with a click.
 - Selections: fill, replace, biome fill, copy/paste, delete chunks, find blocks, list entities.
 - **Structures**: export and import `.mcstructure` (Bedrock) and structure `.nbt` (Java) with rotation and mirroring.
 - **Undo / redo** for world edits; a backup before StrataMC first overwrites a file.
