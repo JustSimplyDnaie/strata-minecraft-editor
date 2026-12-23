@@ -97,8 +97,9 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 
 **Servers**
 - **LAN relay for consoles (experimental):** show a Bedrock server in the LAN games list of consoles and phones
-  on the same network. The server showing up is confirmed on a PlayStation 5. Joining is built in (StrataMC
-  bridges current Minecraft's NetherNet to normal servers), but hasn't been confirmed on a real console yet.
+  on the same network, and join it from there. Confirmed on a PlayStation 5 with Minecraft 1.26.70, joining
+  Lifeboat through the Android app. Other consoles and servers haven't been tried yet. StrataMC lets the console
+  in and sends it on; after that it plays on the server directly.
 - **Host a server:** run a Bedrock or Java server you already have from StrataMC, with a live console, easy
   settings, player lists and one-click world copy. StrataMC never downloads servers for you.
 
@@ -155,8 +156,8 @@ release and open it; Android asks you to allow installs from your browser the fi
 own interface, made for touch: the 2D map with area selection, players and inventories, world settings, NBT editing,
 world checks and the LAN relay. Tablets get the PC layout. Android doesn't have the 3D view, server hosting, AI
 assistants, Discord or preferences sync, and phones don't have the pack editor. Minecraft on Android hides its worlds from other apps:
-**Get a world from Minecraft** in the app shows the ways to get one out. The LAN relay is experimental on phones:
-joining from a console through the phone hasn't been confirmed yet.
+**Get a world from Minecraft** in the app shows the ways to get one out. The LAN relay is experimental;
+joining from a PlayStation 5 through the phone works (tried with Lifeboat).
 
 To check the download, compare its SHA-256 with `strata-android-arm64.apk.sha256` on the release page: on a computer,
 `Get-FileHash strata-android-arm64.apk` (Windows PowerShell) or `sha256sum strata-android-arm64.apk` (Linux).

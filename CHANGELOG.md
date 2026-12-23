@@ -3,6 +3,28 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.16.0] beta — 2026-12-23
+
+**LAN relay (experimental)**
+- Joining from a console works: confirmed on a PlayStation 5 with Minecraft 1.26.70, joining Lifeboat through the Android app. Other consoles and servers haven't been tried yet.
+- Fix: Minecraft 1.26.70 consoles left with "Missing structure data from server" while joining.
+- Lets in Minecraft 1.26.40 to 1.26.70. Before, only 1.26.70 was let in and sent on; older versions were passed through, which most servers don't accept. Versions newer than 1.26.70 are tried too, and the relay says so.
+- When a join fails, the relay says how far the device got (signing in, resource packs, loading, sending on), and what Minecraft couldn't read if it says so.
+- Says when a device's Minecraft is too old, or newer than this StrataMC knows.
+- **Send a relay report** (phones) and **Copy relay report** (PC): what happened on each join, step by step. It has no addresses, server or player names, or sign-in data.
+
+**World health**
+- Fix: "Fix all" said some problems couldn't be fixed when an earlier fix had already removed them.
+
+**Builds between Java and Bedrock**
+- **Paste structure** takes a structure from the other edition and converts its blocks: a Java `.nbt` into a Bedrock world, a Bedrock `.mcstructure` into a Java world, and `.schem` into both. Chest contents, sign text and entities aren't converted, and StrataMC says so. Before, it gave an unclear error or pasted nothing.
+- Fix: a Bedrock build turned while an AI assistant placed it in a Java world kept its stairs and logs facing the old way.
+
+**Map**
+- The Selection window is as tall as it needs to be, so Apply, Paste and Find aren't hidden below its edge.
+- Fix: with Replace open, "With" and "Find blocks" were the same box. Find has its own now, and starts with chests.
+- Fix: Shift+drag starts at the block you pressed, not a little further on.
+
 ## [0.15.0] beta — 2026-12-23
 
 **StrataMC for Android has its own interface**
