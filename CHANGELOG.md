@@ -3,6 +3,10 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.18.1] beta — 2026-12-23
+
+- The dnAI-e card on the start page has a **Set up MCP** button that opens the settings for connecting an AI assistant.
+
 ## [0.18.0] beta — 2026-12-23
 
 **A simpler Simple mode**
