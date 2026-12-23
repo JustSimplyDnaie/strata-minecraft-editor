@@ -3,6 +3,18 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.16.1] beta — 2026-12-23
+
+- Fix: on a small screen, the window opened partly off the edge the first time. It now fits the screen.
+
+**Security**
+- Updates on Windows and Linux are signed now. StrataMC only installs an update signed by JustSimplyDnaie, so someone who got into the download page couldn't send you a changed program. This protects you from this version on. Android already checks this itself.
+- A downloaded world can no longer say which of your saves it came from, so "Replace the game save it was copied from" is only offered for copies StrataMC made itself. Unpacking leaves out such notes.
+- Preferences sync: after signing in with another dnaie.com account, sync pauses and asks first. Before, this PC's nicknames and settings could be added to the new account, or removed here.
+- Damaged or made-up files that unpack to enormous sizes are refused instead of filling the memory or the disk.
+- Texture packs can only use files inside the pack.
+- Smaller changes: sign-in and sync requests are never redirected elsewhere, downloads have a size limit and always a checksum, a wrong reply can't end your sign-in, and the LAN relay has a limit on connected devices.
+
 ## [0.16.0] beta — 2026-12-23
 
 **LAN relay (experimental)**

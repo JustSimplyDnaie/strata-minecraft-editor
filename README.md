@@ -167,7 +167,7 @@ Uninstalling deletes the worlds in the app.
 
 The 3D view needs a GPU with DirectX 12 or Vulkan.
 
-StrataMC checks for updates on start. When a new version is out, it asks before updating, and checks the download's SHA-256 before switching over.
+StrataMC checks for updates on start. When a new version is out, it asks before updating, and only installs an update that JustSimplyDnaie signed (on Windows and Linux; on Android, the system checks that itself).
 
 Windows may warn that the publisher is unknown, because the app isn't code-signed yet. Each release
 lists the file's SHA-256 so you can check your download.
