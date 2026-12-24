@@ -3,6 +3,11 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.20.2] beta — 2026-12-24
+
+- A damaged or made-up structure file with impossible sizes is refused. It could crash StrataMC.
+- Host a server: if Java can't be found, StrataMC says so before it starts anything.
+
 ## [0.20.1] beta — 2026-12-24
 
 - **Servers is now two buttons:** "Host a server" runs your own server on this PC, and "Bedrock forwarding" lets any Bedrock device join a server somewhere else. Each has its own page, and a green dot while it's running.
