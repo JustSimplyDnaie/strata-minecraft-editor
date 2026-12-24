@@ -3,6 +3,11 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.19.1] beta — 2026-12-24
+
+- StrataMC looks for a new version every time it starts, and every few hours while it stays open. It used to look once a day, so a new version could go unnoticed until the next day, and a check without internet used up that day's check.
+- Android: saving a picture of the 3D view no longer says the picture "has your changes".
+
 ## [0.19.0] beta — 2026-12-23
 
 **3D view: blocks look like themselves**
