@@ -3,6 +3,25 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.20.1] beta — 2026-12-24
+
+- **Servers is now two buttons:** "Host a server" runs your own server on this PC, and "Bedrock forwarding" lets any Bedrock device join a server somewhere else. Each has its own page, and a green dot while it's running.
+- 3D view: flower pots in Bedrock worlds show their plant. They had a pink square instead.
+- **Safer updates:**
+  - When an update fails its check, StrataMC only says so. It used to offer the release page, where the same file would be.
+  - Android: the new version is checked before your browser downloads it.
+  - If StrataMC can't change its own folder, the new version goes to your Downloads folder, already checked.
+- Windows: other programs (PowerShell, Java) are started by their full path, so a file with the same name next to StrataMC is never used.
+- Whether to look for updates is set on each device, and no longer synced.
+- A badly damaged Java chunk no longer closes StrataMC when it's saved.
+
+## [0.20.0] beta — 2026-12-24
+
+**Pick your colours**
+- Six colour schemes: Amethyst (the new look), Diamond, Grass, Copper (the old one), Redstone and Mint.
+- **A light version** of each. StrataMC follows your computer or phone when that's set to light, and is dark otherwise. You can also choose dark or light yourself.
+- StrataMC asks for your colours once when it starts. Change them any time in Settings, under Appearance.
+
 ## [0.19.1] beta — 2026-12-24
 
 - StrataMC looks for a new version every time it starts, and every few hours while it stays open. It used to look once a day, so a new version could go unnoticed until the next day, and a check without internet used up that day's check.

@@ -38,6 +38,7 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 - **2D map** of the whole world with levels of detail; worlds with about 190,000 chunks open and pan smoothly.
   - Block or biome colouring, grid, scale bar, measuring, Go to.
   - Spawn and player markers, with nearby players merged into numbered clusters.
+- **Your colours**: six colour schemes, each dark or light. StrataMC follows your system, or you choose.
 - **3D view**: fly around with real block shapes and textures, on a PC or a phone. Place, break and pick blocks, see players and entities, and open chests, signs and mobs with a click. Hide everything above a height to look inside houses and caves, and save what you see as a picture.
 - Selections: fill, replace, biome fill, copy/paste, delete chunks, find blocks, list entities.
 - **Structures**: export and import `.mcstructure` (Bedrock) and structure `.nbt` (Java) with rotation and mirroring.
@@ -100,7 +101,7 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 - Packs in Minecraft's folders are only read; StrataMC works on its own copies.
 
 **Servers**
-- **LAN relay for Minecraft Bedrock:** show a Bedrock server in the LAN games list of the devices on your
+- **Bedrock forwarding** (called LAN relay in the Android app): show a Bedrock server in the LAN games list of the devices on your
   network, and join it from there, with the PC or the Android app as the relay. StrataMC lets the device in and
   sends it on; after that it plays on the server directly. Tested on iPhone, Android, PC and PlayStation.
 - **Host a server:** run a Bedrock or Java server you already have from StrataMC, with a live console, easy
