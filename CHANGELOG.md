@@ -3,6 +3,32 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.21.0] beta — 2026-12-24
+
+**Your changes and your worlds are safer**
+- StrataMC asks before unsaved changes are lost: Save, Don't save or Cancel. "Close world" in the File menu used to drop them without a word, and Simple mode only showed a line at the bottom.
+- If a save fails, what you were changing stays open, still marked as unsaved.
+- **Java worlds that are open in Minecraft** are noticed. StrataMC says so and offers a copy. The other way round, Minecraft doesn't open a world while StrataMC is changing it (on Windows).
+- Copying a Java world that's being played could fail on Windows. Fixed.
+- Simple mode: opening one of Minecraft's own worlds with "Open a folder" opens a copy, like clicking it on the start page.
+
+**Opening worlds**
+- **Zipped Java worlds** open on computers too, also with folders around the world. The same .zip opened again carries on with your copy.
+- Picked a folder too high or too low? StrataMC finds the world in it, or asks which one you mean.
+- Errors say what's wrong and what to do, with "Try again" where that helps.
+
+**Easier to use**
+- **The keyboard is enough.** The map: arrow keys, + and −, Enter for what's in the middle, Space to select. The 3D view: arrow keys to look around. What has the keyboard is easier to see, and questions start on their first button.
+- **Help > Keyboard shortcuts** lists them all.
+- Errors at the bottom are shown in full, with a warning sign and not only in red. World health says "Error" and "Warning" in words.
+- Small windows: the start page's buttons stay readable.
+- Windows like World health and Cheats open in the middle, not over the menu and the sidebar.
+- **Fix:** "This area" kept showing the chests and mobs of the area you had selected before, with their Delete buttons.
+- **Fix:** with that list open, the window slowly grew until it covered the map.
+
+**Android**
+- **Fix:** StrataMC could stop with "isn't responding" when Android made its screen anew, for example after a new wallpaper or theme. It now starts again at your worlds.
+
 ## [0.20.2] beta — 2026-12-24
 
 - A damaged or made-up structure file with impossible sizes is refused. It could crash StrataMC.

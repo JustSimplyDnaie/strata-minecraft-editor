@@ -34,7 +34,7 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
   copy and paste. Big or little endian; gzip, zlib or uncompressed; Bedrock level.dat headers are kept.
 
 **World editing**
-- Open a world folder or a `.mcworld` directly. StrataMC works on its own copy of a `.mcworld`. Bedrock worlds export as `.mcworld`, Java worlds as a `.zip` for your saves folder.
+- Open a world folder, a `.mcworld` or a zipped Java world directly. StrataMC works on its own copy of a `.mcworld` or `.zip`. Bedrock worlds export as `.mcworld`, Java worlds as a `.zip` for your saves folder.
 - **2D map** of the whole world with levels of detail; worlds with about 190,000 chunks open and pan smoothly.
   - Block or biome colouring, grid, scale bar, measuring, Go to.
   - Spawn and player markers, with nearby players merged into numbered clusters.
@@ -176,8 +176,9 @@ StrataMC checks for updates on start. When a new version is out, it asks before 
 Windows may warn that the publisher is unknown, because the app isn't code-signed yet. Each release
 lists the file's SHA-256 so you can check your download.
 
-**Always keep a backup of worlds you care about.** StrataMC never edits a `.mcworld` in place. It does
-edit world folders you open directly, so back those up first.
+**Always keep a backup of worlds you care about.** StrataMC never edits a `.mcworld` or `.zip` in place, and in
+Simple mode it opens Minecraft's own worlds as a copy. It does edit other world folders you open directly (and in
+Advanced mode any folder), so back those up first. It doesn't change a world that's open in Minecraft.
 
 ## Versioning
 
