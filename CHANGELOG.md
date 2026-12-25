@@ -3,6 +3,21 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.22.0] beta — 2026-12-25
+
+**Host a server**
+- **Get a server from inside StrataMC.** Pick Bedrock or Java, see the version, the size and where it goes, accept the Minecraft EULA, and StrataMC downloads it from Mojang and picks it for you. It always gets a folder of its own, so servers and worlds you have stay as they are.
+- **Your AI assistant can work with the server you host:** see who's playing, read the console, send commands and build. Off until you turn it on in Settings > AI assistants, and only for the server StrataMC runs on this PC. Stopping the server, operators, bans and settings need a second switch. Every command is listed.
+- **Bedrock devices can join more easily:** StrataMC sets the ports a new Bedrock server needs (without them, joining from the LAN list failed with the error "Boat"), points out an empty allow list, shows which address to use when the PC has several network adapters, and helps when Windows Firewall blocks the server.
+- StrataMC says so when a server needs a newer Java than this PC has, or when Windows blocks the server.
+- A server that's slow to read its console can't hold up StrataMC's window any more.
+
+**Worlds**
+- Java 26.4 worlds: biomes can be changed again, now block by block as the game saves them. The three new biomes (dappled forest, ice caves and sulfur caves) are in the list.
+
+- Backups made before a change, exported world files and the pack lists the cheats clean-up edits are stored on the disk before StrataMC goes on, so a power cut can't leave them empty.
+- Cheats clean-up: a pack that's moved to a backup on another drive is only removed once its copy is complete.
+
 ## [0.21.1] beta — 2026-12-25
 
 - Java 26.1 to 26.4: worlds saved by these versions work again. Minecraft changed how it saves them, so StrataMC 0.21.0 and older didn't list the players (26.1 and newer) and read every block as air (26.3 and newer). **Don't edit blocks of a 26.3 or newer world with an older StrataMC.** Biomes of 26.4 worlds can be seen, but not changed yet.

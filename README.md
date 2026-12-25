@@ -104,8 +104,11 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 - **Bedrock forwarding** (called LAN relay in the Android app): show a Bedrock server in the LAN games list of the devices on your
   network, and join it from there, with the PC or the Android app as the relay. StrataMC lets the device in and
   sends it on; after that it plays on the server directly. Tested on iPhone, Android, PC and PlayStation.
-- **Host a server:** run a Bedrock or Java server you already have from StrataMC, with a live console, easy
-  settings, player lists and one-click world copy. StrataMC never downloads servers for you.
+- **Host a server:** get the official Bedrock or Java server from Mojang with one click (after you accept the
+  [Minecraft EULA](https://aka.ms/MinecraftEULA)), or pick one you already have. Live console, easy settings, player lists and
+  one-click world copy. Every server gets its own folder, so the ones you have stay as they are. A Java server
+  needs Java on your PC. For Bedrock, StrataMC sets the ports joining needs, points out an empty allow list and helps with
+  Windows Firewall (only after you accept Windows' own prompt). On Windows, protection like Smart App Control can block a server program; StrataMC tells you when it does.
 
 **Discord**
 - Rich Presence (Settings → Discord, on by default): shows "Editing a Minecraft world" on your Discord profile; the world name only if you allow it.
@@ -123,13 +126,15 @@ Ask an AI assistant to find things in a world ("where are the elytras?", "who wr
 - **World analysis:** `world_overview`, top-down text maps, block statistics for whole areas, block finders with per-chunk counts, entity counts, scoreboards and build-vs-blueprint checks, all in short answers that save the assistant's usage.
 - **Raw NBT** for power users and AI: keys, paths, Bedrock database records and world files, with automatic backups.
 - **Packs:** assistants can list, read, create, convert and write packs and functions inside StrataMC's packs folder.
+- **Your own server (opt-in):** an assistant can see if the server you host in StrataMC is running and who's playing, read its console, send commands and build with `setblock`/`fill`.
 - **Guide:** the `help` tool (and the `strata://guide` resource) teaches assistants the tools and recipes.
 
 - **MCP server:** `strata.exe --mcp`. For Claude Code: `claude mcp add --scope user strata -- "C:\path\to\strata.exe" --mcp`. For Claude Desktop and other clients: `{"mcpServers":{"strata":{"command":"C:\\path\\to\\strata.exe","args":["--mcp"]}}}`. Settings → AI assistants has buttons that copy these.
 - **Command line:** `strata find-items --item elytra`, `strata find-signs --text welcome`, `strata list-players`, `strata investigate <player>`, `strata show --x 100 --z -20 --3d`, `strata call <tool> '<json>'`, `strata tools`, `strata help`. Add `--json` for structured output.
 - **Changing worlds (opt-in):** with Settings → AI assistants → "Let AI assistants change the open world" (off by default, needs the read switch), assistants can also `set_blocks` (up to 4,096 per call), `set_nbt` (player, level.dat or block entity, e.g. `Inventory[3].Count`), `give_item`, `remove_item` and `apply_health_fix`. Every change shows in the status bar and under "Recent AI changes"; block changes undo with Ctrl+Z, player and level.dat changes are backed up next to the world first. Changes go to StrataMC's copy and reach Minecraft only when you save and export. CLI: `strata set-blocks`, `set-nbt`, `give-item`, `remove-item`, `apply-health-fix`; `--world <folder> --allow-writes` edits a folder in place but never one of Minecraft's own save folders.
+- **The server you host (opt-in):** Settings → AI assistants → "Let your AI send commands to the server you host" (off by default, needs the read switch) turns on `server_status`, `server_console`, `server_command` and `server_build`, only for the server this StrataMC started, never for one it forwards. Commands for playing and building work; `stop`, `op`, `kick`, `ban`, the allow list, game rules, functions and commands StrataMC doesn't know need a second switch. One command per call, at most 20 in 10 seconds; every command is listed under "Commands from your AI". There's no undo on a running server. Console text comes from your players: it's passed on marked as data and without network addresses, but an assistant can still be misled by it.
 - Read tools: with `--world <folder>` (or the `world` argument) a world is opened read-only, no setting needed. Without it they use the world open in StrataMC, which needs Settings → AI assistants → "Let AI assistants on this PC read the open world" (off by default). That link only listens on 127.0.0.1 and needs a secret token stored in `%LOCALAPPDATA%\Strata\mcp-link.json`.
-- Privacy: world data you ask about (player names, XUIDs, positions, sign text, books) is sent to your AI assistant's provider. Only enable this for worlds you're allowed to share.
+- Privacy: world data you ask about (player names, XUIDs, positions, sign text, books, and the console with its chat if you turn that on) is sent to your AI assistant's provider. Only enable this for worlds you're allowed to share.
 
 ## Supported versions
 
