@@ -135,7 +135,7 @@ Ask an AI assistant to find things in a world ("where are the elytras?", "who wr
 
 | | |
 |---|---|
-| **Java Edition** | 1.13 and newer (Anvil worlds, including LZ4-compressed chunks) |
+| **Java Edition** | 1.13 to 26.4 (Anvil worlds, including LZ4-compressed chunks) |
 | **Bedrock Edition** | 1.2.13 and newer (LevelDB worlds, sub-chunk formats 1, 8 and 9; `.mcworld`) |
 | **NBT files** | Any NBT file (`.dat`, `.nbt`, `.mcstructure`, `.schem`, `.litematic`…): big or little endian, gzip, zlib or uncompressed |
 

@@ -3,6 +3,16 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.21.1] beta — 2026-12-25
+
+- Java 26.1 to 26.4: worlds saved by these versions work again. Minecraft changed how it saves them, so StrataMC 0.21.0 and older didn't list the players (26.1 and newer) and read every block as air (26.3 and newer). **Don't edit blocks of a 26.3 or newer world with an older StrataMC.** Biomes of 26.4 worlds can be seen, but not changed yet.
+- If a future Minecraft saves blocks in a way StrataMC doesn't know, it now says so instead of reading them as air.
+- If the PC freezes or loses power while a world is put into Minecraft, compacted or saved, a whole world is always left: at the next start StrataMC finishes the job or puts the old world back.
+- Java 1.21.11 and newer: World settings, the cheats check and AI tools read the new game rules. For 26.1 and newer also difficulty, time, weather and seed, which Minecraft now keeps in other files.
+- If the PC or StrataMC stops in the middle of a change, StrataMC offers to put those parts of the world back the next time you open it. A change that fails halfway is put back by itself.
+- Bedrock: a save that fails (a full disk, for example) can no longer take later edits with it.
+- Android: after a new wallpaper or theme, StrataMC goes back to the world you had open, with the edit you hadn't saved yet. It used to start at the list of worlds.
+
 ## [0.21.0] beta — 2026-12-24
 
 **Your changes and your worlds are safer**
