@@ -3,6 +3,27 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.27.0] beta — 2026-12-26
+
+**3D view**
+- **Minecraft's own textures are one click away.** A bar above the 3D view offers the ones from your own Minecraft, or downloads them from Mojang. Simple mode shows the Textures menu right in its panel; it used to be hidden under "More options".
+- **Field of view:** Settings > 3D view, and beside the view itself, from 30 to 110. After a few minutes in 3D, StrataMC asks once whether you want to see more.
+- **Double chests look like double chests**, in Java and Bedrock worlds. Chests also show the top of their lid; with Java packs it was the dark inside.
+- **Players hold things as in Minecraft:** swords and tools by the handle, blocks in front of the hand, shields on the arm.
+- **Select a sign** to see what it says and some of its NBT.
+
+**Worlds and tabs**
+- **Ctrl+W no longer closes your world by accident.** In the 3D view it only flies fast. Elsewhere it asks before it closes a world.
+- **Ctrl+Shift+T** opens what you closed last again.
+- **New copies replace old ones.** Each time you open a world from Minecraft, StrataMC makes a copy, and the old ones stayed forever. Now older copies of the same world that you never changed are deleted. If you did change one, StrataMC asks first. Recent shows the world's name instead of its folder's.
+- Saving a player is one **Save as…** menu now, with StrataMC file or NBT.
+- The "Who is ...?" window can be made taller and lower.
+
+**AI player and assistants**
+- **After a broken connection it goes on where it was:** it follows, stays with or guards the same player again.
+- **StrataMC tells you five days before your sign-in runs out**, in Settings, on the AI player's page and through the AI when it joins. The AI player used to just stop.
+- **Changed: the command line needs preferences sync too,** also with `--world`. AI assistants already did. Without it, `strata <tool>` says how to turn it on. That needs StrataMC's window once, so scripts on a computer without a screen can't use the tools any more.
+
 ## [0.26.0] beta — 2026-12-26
 
 - **The AI player can join Realms and friends' worlds**, with its own Microsoft account: Servers > AI player > Where it plays > "Find Realms and friends' worlds". That account has to be a member of the Realm, or friends on Xbox with whoever has the world open. The same warning holds: the account can be banned for it. **Very new:** the way there works in our tests, over Minecraft's real service into a test server of ours, but nobody has joined a real Realm or friend's world with it yet. Behind some networks no connection may come about.
