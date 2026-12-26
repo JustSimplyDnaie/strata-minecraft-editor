@@ -132,6 +132,7 @@ Ask an AI assistant to find things in a world ("where are the elytras?", "who wr
 - **Packs:** assistants can list, read, create, convert and write packs and functions inside StrataMC's packs folder.
 - **Your own server (opt-in):** an assistant can see if the server you host in StrataMC is running and who's playing, read its console, send commands and build with `setblock`/`fill`.
 - **Play with an AI (opt-in):** Servers → AI player lets an assistant join your Bedrock server, or a world open on a console, phone or PC in your home network, as a player of its own: it follows and guards you, gathers, crafts, builds and chats. You set where it plays, whom it belongs to and what it may do. It joins as a guest. It can also use a Microsoft account, but that account can be banned for it: StrataMC has to tell Minecraft's sign-in that it is Minecraft, which isn't approved. A model on your own PC can use it too, over a local address with a token that the page shows.
+- **Companion (Android):** the same player without an AI, for phones and tablets. See Android below.
 - **Guide:** the `help` tool (and the `strata://guide` resource) teaches assistants the tools and recipes.
 
 - **Needs preferences sync:** since 0.25, AI assistants only work with preferences sync on (Settings → AI assistants → "Turn on preferences sync…"). It keeps your StrataMC settings and nicknames in your dnaie.com account, and since 0.30 the AI player's settings (unless you switch that off) and, only if you want, its Microsoft sign-in, locked so that dnaie.com can't open it. Your worlds stay on your PC.
@@ -170,9 +171,18 @@ then run `./strata`, or `./install.sh` to add it to your apps menu. Settings and
 release and open it; Android asks you to allow installs from your browser the first time. The phone app has its
 own interface, made for touch: the 2D map with area selection, players and inventories, world settings, NBT editing,
 world checks and the LAN relay. Tablets get the PC layout. Android doesn't have placing blocks in 3D, server hosting, AI
-assistants, Discord or preferences sync, and phones don't have the pack editor. Minecraft on Android hides its worlds from other apps:
+assistants and the AI player, Discord or preferences sync, and phones don't have the pack editor. Minecraft on Android hides its worlds from other apps:
 **Get a world from Minecraft** in the app shows the ways to get one out. The LAN relay
 in the app works with Minecraft Bedrock (tested on iPhone, Android, PC and PlayStation).
+
+**Companion on Android:** a second player that joins your world, follows you and guards you. It goes by simple rules,
+without an AI assistant, and needs no account. Press Start on its page (More → Companion), then open your world in
+Minecraft on the same phone, with "Multiplayer" and "Visible to LAN players" on. It can also join a world open on another device
+in your home network, or a server that lets guests in (elsewhere only if you're allowed to use it there). **Follow me**,
+**Come here**, **Stay**, **Guard me**, **Stop** and **Leave** are on its page and on a round button over Minecraft, if you allow
+"Display over other apps". The notification has the most important ones. Orders in the game work too: `/tell <its name> follow me`.
+It plays only while Minecraft is in front. Everything stays on the phone: it talks only to the world or server you
+chose, and nothing about it goes to dnaie.com.
 
 To check the download, compare its SHA-256 with `strata-android-arm64.apk.sha256` on the release page: on a computer,
 `Get-FileHash strata-android-arm64.apk` (Windows PowerShell) or `sha256sum strata-android-arm64.apk` (Linux).

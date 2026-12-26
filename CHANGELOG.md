@@ -3,6 +3,14 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.31.0] beta — 2026-12-26
+
+- **New on Android: a companion.** A second player joins the world you have open in Minecraft on the same phone, follows you and guards you. No AI, no account, no PC. Find it under More > Companion.
+- **Command it inside Minecraft** with a small round button: Follow me, Come here, Stay, Guard me, Stop, Leave. It also shows its health. Android asks once whether StrataMC may show it over other apps. It works without that too: from its page and from the notification.
+- It can also join a world open on another device in your home network, or a server that lets guests in. Realms and servers with sign-in don't work.
+- Tried on a real phone (Pixel 8): it was in the world within seconds, followed, stayed, came when called, fought off a monster, and stayed connected while another app was open for a moment.
+- **Fix: a black strip beside the camera** on phones held sideways.
+
 ## [0.30.1] beta — 2026-12-26
 
 - **Fix: item names showed Minecraft's colour codes** (such as "§r§l§3") in lists, tooltips and Investigate.
