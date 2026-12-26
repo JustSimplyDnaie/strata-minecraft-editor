@@ -3,6 +3,19 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.26.0] beta — 2026-12-26
+
+- **The AI player can join Realms and friends' worlds**, with its own Microsoft account: Servers > AI player > Where it plays > "Find Realms and friends' worlds". That account has to be a member of the Realm, or friends on Xbox with whoever has the world open. The same warning holds: the account can be banned for it. **Very new:** the way there works in our tests, over Minecraft's real service into a test server of ours, but nobody has joined a real Realm or friend's world with it yet. Behind some networks no connection may come about.
+- **The AI player can use a server's menus:** lists of buttons, questions, forms to fill in, talks with an NPC and menus made of a chest. It can use a compass or another item that opens one, and it sees the scoreboard, titles and boss bars. It's told to ask you first before anything that costs something, agrees to rules or can't be undone. Assistants that were connected before need to reconnect to see the new tool.
+- **"Leave the world" now holds:** the AI can't join again by itself until you press Join now or tick "The AI may join by itself", also after a restart. One button takes all AI players out at once.
+- **Fewer settings for the AI player:** in Simple mode one choice stands for several, such as Bodyguard, Companion or On its own, and the nine groups are five. Advanced mode still shows every setting. What you've set stays as it is.
+- **It knows you on servers that dress names up:** with colours, ranks in brackets, symbols, hearts or levels around your name, in chat, in the player list and above your head, and also where the server writes the whole chat line itself. Somebody whose rank or message only contains your name isn't taken for you.
+- **Fixed, worlds and settings:** closing the window at the sign-in screen threw away unsaved changes without asking. A change an assistant made could be made twice if the connection broke at that moment. A setting changed during a sync was put back, and two open windows overwrote each other's settings.
+- **Fixed, sign-in and sync:** cancelling "Sign in again to sync" no longer locks the window. When the sync's sign-in runs out, assistants and the AI player's page now say what to press. A token made while you turned sync off is given back.
+- **Fixed, AI player:** "stay with me" understands "no, follow me", and an errand you asked for is finished first. It hits back while a menu is open. A "yes" to killing somebody's animal counts once. Servers can't send it into your home network by a detour. Full servers slow it down much less. With the Microsoft account gone, it can be a guest again.
+- **Log:** a few names and addresses that still got through the filter don't any more, and "Off" also counts for StrataMC running without a window.
+- An idle window with sync on no longer wakes up every five seconds, and neither does the connection to assistants.
+
 ## [0.25.1] beta — 2026-12-26
 
 - **Fix: preferences sync couldn't be turned on again, so AI assistants stayed paused.** "Sign in again to sync" signed you in at dnaie.com, but StrataMC then threw the new sign-in away. This affects everyone who had to sign in again for sync, for example after 30 days. Update, then press **Sign in again to sync** once more in Settings > Account & sync. Your assistant goes on by itself after that.
