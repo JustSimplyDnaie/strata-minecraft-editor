@@ -3,6 +3,13 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.30.0] beta — 2026-12-26
+
+- **Preferences sync takes the AI player's settings along:** how it behaves, whose it is, your notes for it and the server it plays on. If you already sync, StrataMC asks you once. It can be switched off in Settings > Account & sync. That you're allowed to play on a server stays a tick on each PC.
+- **Its Microsoft sign-in can go along too, if you want.** StrataMC locks it on your PC with a code it makes up, and you type that code on your other PC. dnaie.com only stores the locked version and can't open it. Off until you turn it on. The warning about bans stays the same, and you tick it on each PC.
+- **You can take the AI player's settings off dnaie.com again** without deleting the rest of what's synced.
+- **For dnaie.com admins:** a safeguard you switch off for testing stays off until you switch it on again, also after a restart. The AI player's page keeps reminding you.
+
 ## [0.29.0] beta — 2026-12-26
 
 **Who is that player?** Bedrock worlds never store gamertags as such, but there's more in them than StrataMC used to look at. All of it stays on your PC.
