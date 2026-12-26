@@ -3,6 +3,11 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.25.1] beta — 2026-12-26
+
+- **Fix: preferences sync couldn't be turned on again, so AI assistants stayed paused.** "Sign in again to sync" signed you in at dnaie.com, but StrataMC then threw the new sign-in away. This affects everyone who had to sign in again for sync, for example after 30 days. Update, then press **Sign in again to sync** once more in Settings > Account & sync. Your assistant goes on by itself after that.
+- The text about the log in Settings says more exactly what it filters out.
+
 ## [0.25.0] beta — 2026-12-26
 
 - **If your AI assistant stopped working after this update:** AI assistants now need preferences sync. Press **Turn on preferences sync…** in Settings > AI assistants; you see what's stored in your dnaie.com account before you agree. Your assistant then goes on by itself, without connecting it again. Your worlds stay on this PC.
