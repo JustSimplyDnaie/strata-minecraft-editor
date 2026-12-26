@@ -3,6 +3,18 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.25.0] beta — 2026-12-26
+
+- **If your AI assistant stopped working after this update:** AI assistants now need preferences sync. Press **Turn on preferences sync…** in Settings > AI assistants; you see what's stored in your dnaie.com account before you agree. Your assistant then goes on by itself, without connecting it again. Your worlds stay on this PC.
+- The dnaie.com admin check uses the sync's sign-in, so there's no second trip to the browser.
+- **The AI player doesn't wander off any more.** After "follow me" or "stay with me" it stays near you, whatever the AI thinks of. It goes further away only when you ask for something, and comes back by itself afterwards. "Stop" or "wait here" ends it.
+- Names of players can be written in any case: "dan" finds "Dan".
+- **You choose how much StrataMC logs:** Settings > General > Log, from Off (nothing at all) and Crashes only to Normal and Detailed. The log stays on your device and can be deleted there. StrataMC filters chat, names, addresses and keys out of it, but look through it before you share it.
+- Adding a Microsoft account: one button opens Microsoft's page with the code filled in, and another copies that link for a private window. Signing in from inside StrataMC has now worked on Windows with a real account; joining a server with it, and all of it on Linux, hasn't been tried yet.
+- A server may send the AI player on to another one, such as from a lobby into a game: Servers > AI player > Where it plays. Off until you allow it, and never to a device in your home network from outside.
+- After too many joins it says how long to wait. dnaie.com admins can join as often as they need for testing.
+- If you tell the AI player to kill an animal that belongs to somebody, such as a trader's llama, it asks you once and does it after your yes. It used to refuse always.
+
 ## [0.24.0] beta — 2026-12-26
 
 **Where the AI player can join**
