@@ -3,6 +3,13 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.30.1] beta — 2026-12-26
+
+- **Fix: item names showed Minecraft's colour codes** (such as "§r§l§3") in lists, tooltips and Investigate.
+- **Phones:** after you pick a world file, the start page says that it's being copied in. Before, nothing happened for a few seconds with big worlds.
+- **Phones:** the small buttons in Investigate are big enough for a finger, and progress bars no longer look like buttons.
+- Tried on a real phone (Pixel 8): a 1.2 GB world with 325 players opens in about half a minute the first time, and the 3D view runs smoothly.
+
 ## [0.30.0] beta — 2026-12-26
 
 - **Preferences sync takes the AI player's settings along:** how it behaves, whose it is, your notes for it and the server it plays on. If you already sync, StrataMC asks you once. It can be switched off in Settings > Account & sync. That you're allowed to play on a server stays a tick on each PC.

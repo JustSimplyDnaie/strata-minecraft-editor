@@ -51,7 +51,7 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 
 **Player identification**
 - Every player in one searchable list. Bedrock account-ID records are folded into their player.
-- **Investigate: "who is this player?"** Worlds never store gamertags, so StrataMC gathers the clues the
+- **Investigate: "who is this player?"** Minecraft doesn't save gamertags in a world, so StrataMC gathers the clues the
   world does hold, on request, for one player at a time:
   - account IDs, last position, bed, game mode and level
   - every item they hold, including inside shulker boxes, each with a **Go** button that opens it in the
