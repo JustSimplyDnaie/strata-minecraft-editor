@@ -3,6 +3,17 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.28.0] beta — 2026-12-26
+
+- **The AI player can send commands you ask for,** also a server's own ones and without operator rights: write "run /spawn" in the chat or whisper it. Off until you tick "Send game commands you ask for" under Servers > AI player > What it may do and see. A second tick also takes them from the AI's own app. It never sends op, kick, ban, stop and the like for somebody in the game.
+- **Type a command for it yourself** on the AI player's page while it plays.
+- **It knows a server's commands and hears what came of one:** the AI can look up what a server offers and how each command is written, as Minecraft's own suggestions show it.
+- **No talking in the game:** "How much it chats" has a new choice, "Not in the game". It then writes nothing into Minecraft and answers in its own app, such as Claude. Commands you ask for, and what you ask it to say, still go out.
+- **Changed:** a server may now send the AI player on to another one, such as from a lobby into a game, unless you turn that off under Where it plays. It used to be off. Never to a device in your home network from outside.
+- When you change the AI player's settings while it plays, the AI is told what you want now. Before, it only read that when it joined.
+- **"Who is ...?" shows what it knows at once,** and the rest fills in while you read. The slow search through the whole world comes last. Signs near a player who has no bed, or whose bed is at the world spawn, are left out: they're everybody's.
+- **Fixed:** the field of view setting did nothing in 3D on phones.
+
 ## [0.27.0] beta — 2026-12-26
 
 **3D view**
