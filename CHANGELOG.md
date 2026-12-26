@@ -3,6 +3,18 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.23.0] beta — 2026-12-26
+
+**Play with an AI**
+- Servers > AI player: an AI assistant connected to StrataMC can join your Bedrock world as a player of its own. It walks, follows you, chats, gathers, crafts, builds, uses chests, unpacks shulker boxes, eats, sleeps, wears armour and defends itself. To get somewhere it can also dig, bridge and climb, and it says so. Up to four at once.
+- Off until you turn it on. It joins only the address you type, listens only to the players you name, and by default sees only what a player would see. A Stop button ends whatever it's doing.
+- **It's your bodyguard:** near you it fights the monsters that attack you, and it stays with you while it has nothing else to do. "Stop guarding" in chat ends that until you ask again; the page has it too.
+- **You decide how it plays:** whether it follows you, helps when you fight, builds, takes things from chests, gives things away, how much it chats and more. StrataMC holds it to that, whatever the AI wants.
+- If the AI falls silent, its player stops and waits near by. It still eats, defends itself and gets out of fire and lava.
+- **A local AI can play too:** a model that runs on your own PC can use the AI player over an address only this PC can reach, with a secret token. Off until you turn it on. `strata --ai-player` runs it without a window.
+- On a server outside your home network you first confirm that you may use an AI player there. On any server that isn't on your PC it sees and hits no better than a person.
+- It joins as a guest, so the server needs `online-mode=false`. On such a server anyone who can reach it can use your name, also to give your AI player orders: keep it in your home network. Signing in with a Microsoft account isn't possible yet.
+
 ## [0.22.0] beta — 2026-12-25
 
 **Host a server**
