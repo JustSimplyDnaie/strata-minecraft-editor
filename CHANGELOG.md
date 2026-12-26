@@ -3,6 +3,18 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.29.0] beta — 2026-12-26
+
+**Who is that player?** Bedrock worlds never store gamertags as such, but there's more in them than StrataMC used to look at. All of it stays on your PC.
+
+- **Names add-ons have saved.** Land claims, homes, shops and the like often keep a player's name beside their number. StrataMC finds those in any Bedrock world and shows them instead of "Player 683a21f3...".
+- **Xbox accounts, for certain.** If a player has written a sign or book anywhere in the world, StrataMC can now tell that it was them, and lists all their signs.
+- **Check a guess:** paste an XUID in "Who is ...?" and it says whether that's them.
+- Players who are the same account, or played on the same device, are linked to each other.
+- **A connected AI can look further.** Every add-on saves things its own way, so an assistant can now search any add-on's data for a player (`addon_data`) and suggest names (`suggest_player_names`). You tick the ones you want. Assistants that were connected before need to reconnect to see these.
+
+**Also:** 0.28 let servers send the AI player on to another one, also for those who had switched that off. The AI player's page now says so once, with a button to turn it off again.
+
 ## [0.28.0] beta — 2026-12-26
 
 - **The AI player can send commands you ask for,** also a server's own ones and without operator rights: write "run /spawn" in the chat or whisper it. Off until you tick "Send game commands you ask for" under Servers > AI player > What it may do and see. A second tick also takes them from the AI's own app. It never sends op, kick, ban, stop and the like for somebody in the game.

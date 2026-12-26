@@ -117,6 +117,10 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 - See where a world's space goes (orphan entities, bloated palettes, unused maps, old records…) with
   Safe / Review / Risky labels, previews, undo or a backup, and database compaction.
 
+**Windows warns about a download?** "Windows protected your PC" shows because StrataMC isn't signed. First compare the
+file's SHA-256 with the one on the release page. Then "More info" > "Run anyway" should start it. Where Smart App
+Control is on, Windows may block StrataMC altogether.
+
 ## AI assistants (MCP and command line)
 
 Ask an AI assistant to find things in a world ("where are the elytras?", "who wrote the sign saying welcome?") and let StrataMC show them, or to build: houses, towers, command-block systems and shops, with undo.
