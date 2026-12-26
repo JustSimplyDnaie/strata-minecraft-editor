@@ -3,6 +3,32 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.24.0] beta — 2026-12-26
+
+**Where the AI player can join**
+- **Worlds open on a console, phone or PC in your home network**, without a server: Servers > AI player > Where it plays > "Find worlds open in my home network". As a guest it can only whisper there, and you whisper to it. Tested with a PlayStation.
+- **Servers that ask for a Microsoft account, at your own risk.** Off unless you set it up under Servers > AI player > Microsoft account. **The account can be banned for it, also for good:** Minecraft's sign-in only accepts the official game, so StrataMC tells it that it is Minecraft, which Mojang and Microsoft haven't approved. Use a separate account that you could do without, never your main one. You sign in on Microsoft's own page; "Sign out and forget" removes it again. **New and not proven yet:** signing in from inside StrataMC hasn't been tried with a real account, and on Linux not at all. Realms don't work yet.
+
+**Whom it belongs to**
+- An AI player belongs to one player, and only they give it orders. It can also talk with others, if you like, and tells you what it said to them. From an older version the first name on your list becomes the one it belongs to; the page says so.
+- What you say to it reaches the AI first, whatever else it's doing.
+
+**A better bodyguard**
+- It also protects you from players who attack you, except in a duel you asked for.
+- It goes for archers that keep their distance, behind a shield if it has one, or takes cover.
+- When you tell it to fight someone, it hits first and keeps at it until it's done or you say stop. It makes peace when they apologise or run away.
+
+**Seeing and finding**
+- It sees the land much further away: near, normal or far, as you choose.
+- It can go to, follow and guard a player it can't see at the moment. On servers that aren't on your PC it finds players only like a person could. That safeguard is on for everyone.
+- It reads maps.
+
+**More**
+- The AI player page is shorter, with less to read.
+- It only uses an item once everybody can see it in its hand.
+- It can send one simple game command when you ask for it in the game, such as a tp. Off until you allow it, and only where it has operator rights.
+- `strata --ai-player-stop` ends an AI player that runs without a window (`strata --ai-player`): it leaves the world politely first. A second start says that one is running already.
+
 ## [0.23.0] beta — 2026-12-26
 
 **Play with an AI**
