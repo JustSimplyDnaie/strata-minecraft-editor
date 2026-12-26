@@ -3,6 +3,32 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.33.1] beta — 2026-12-26
+
+**The AI player's page, sorted out**
+
+- Its settings are now eight squares with icons that show at a glance what's set: Server, Name and owner, AI and fair play, and how it plays: Following, Fighting, Building, Sight, Chat.
+- Settings that belong together are now one question. "Guards you", for example, replaces three separate settings about monsters.
+- **Settings per server.** How it plays can be the same everywhere, or different on one server.
+- **One list for all places:** servers you've used, worlds open at home, Realms and friends' worlds, with one search.
+- **Ask it to move.** "Come to my Realm" is enough: the AI goes to another server, world or Realm, but only where you've ticked that an AI player is allowed, or in your home network.
+- It now knows what kind of place it's in, so it no longer takes a server's lobby for your own world.
+- **"Fight me" works everywhere now:** with a button on the page, and, in your own world or home network, when you ask in the AI's own app. Say "stop" in the game to end it.
+- **It notices when chat doesn't get through** in a world that's open to your network, and whispers instead. It also tells you how to whisper to it.
+- **It hits faster**, about three times a second, as people do, on every server. "Very fast" still works only on a server on your own PC.
+- **"Send game commands you ask for" is on from the start** for new users. If you've used the AI player before, your choice stays.
+
+**Less space, less clutter**
+
+- **StrataMC cleans up after itself.** A copy of a Minecraft world that you didn't change is deleted once you're done with it. Open the world again and you get a fresh copy. Copies with changes stay.
+- **New: File > World copies.** See every copy and backup with its size and date, and delete the ones you don't need. Minecraft's own worlds aren't touched.
+- **Recent shows each world once,** without colour codes, and says which folder a file is in when two have the same name.
+- **The start screen adapts to you:** what you had open last comes first, then the tools you use most, each with its current state. What you use is remembered on your PC only.
+
+**Fix**
+
+- `strata --version` now also shows the version when typed in a Windows console.
+
 ## [0.31.0] beta — 2026-12-26
 
 - **New on Android: a companion.** A second player joins the world you have open in Minecraft on the same phone, follows you and guards you. No AI, no account, no PC. Find it under More > Companion.
