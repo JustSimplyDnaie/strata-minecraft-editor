@@ -207,10 +207,12 @@ Advanced mode any folder), so back those up first. It doesn't change a world tha
 
 StrataMC uses [Semantic Versioning](https://semver.org): `MAJOR.MINOR.PATCH`.
 
-- **While in beta (0.x):** a new MINOR version (0.2.0) adds features; a PATCH version (0.1.1) only fixes bugs.
+- **While in beta (0.x):** a new MINOR version (0.38.0) brings a batch of new features for all systems; a PATCH version (0.37.1) brings
+  fixes and small improvements, for Windows only.
+- **The letter behind it:** `b` is a published version (beta), `a` one that's only being tried out.
 - **From 1.0.0:** a new MAJOR version is reserved for changes that could affect how your existing files are handled.
 - **Version and build:** each build shows its version and build stamp in **Help → About** and in the
-  sidebar, for example `StrataMC 0.1.0 beta (2026-12-11 · c297e91)`.
+  sidebar, for example `StrataMC 0.37.1b (2026-12-11 · c297e91)`.
 - **Changelog:** every release is listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Roadmap

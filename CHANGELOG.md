@@ -3,6 +3,20 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.37.1b] — 2026-12-27
+
+**Beacon**
+
+- **Friends get in on more networks.** If no direct way between a friend and your PC comes about, the game goes by one of Minecraft's own relay servers, as it does between friends in Minecraft. It stays encrypted between your friend and your server. A direct way is still used if there is one: it's faster.
+- Beacon shows the ping of each friend who plays through your PC, and the friends list shows how many play. A server that doesn't say how many play is no longer shown with "0 players".
+- The Beacon report says whether the relay works.
+- **Fixed:** a friend's address could arrive before their request to join. It was thrown away then, and joining failed.
+- **Fixed:** on a slow connection, a friend's Minecraft could miss that it was let in, and waited until it gave up. It's told again now.
+
+**Versions**
+
+- The letter behind the version says what it is: `b` is a published one (beta), `a` one that's only being tried out.
+
 ## [0.37.0] beta — 2026-12-27
 
 **Beacon: friends can play on a server at your home**
