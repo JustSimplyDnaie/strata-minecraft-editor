@@ -3,6 +3,26 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.38.0b] — 2026-12-27
+
+For Windows, Linux and Android. Hosting a server works on Windows and Linux.
+
+**Host a server**
+
+- **Show it to friends with one button.** Beacon then shows your server in a friends list, without entering it there again.
+- **Restarts that players understand.** Before a restart or a stop, players read why and see a countdown of 15 seconds. "Ready" now only shows when friends can really join.
+- **Backups:** by hand, every day while the server runs, and by itself before StrataMC changes the world. The newest 7 are kept, and one click puts a backup back.
+- **Texture packs:** pick a file and players get it when they join. You choose if they must use it.
+- **Closing StrataMC while your server runs** asks first, tells the players and saves the world. The server also saves when the PC shuts down.
+- **The console** of a Bedrock server only takes commands for managing it while cheats are off, such as `say`, `kick`, `op` and the allow list. That goes for AI assistants too. With cheats on, every command works.
+- Live commands as buttons, and bringing a player's things over from another world: both for Strata admins.
+- The page is shorter, and details are folded away.
+
+**Beacon**
+
+- **Fixed:** Beacon stopped accepting friend requests by itself. If something does go wrong, it says what, and the message goes away as soon as it works again.
+- A server that doesn't say how many can play now shows room for 67.
+
 ## [0.37.3b] — 2026-12-27
 
 For Windows, Linux and Android. On Linux and Android it also brings everything from 0.37.1b and 0.37.2b, above all this: StrataMC no longer stands still when Beacon shows a public server.
