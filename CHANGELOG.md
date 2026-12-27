@@ -3,6 +3,19 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.37.0] beta — 2026-12-27
+
+**Beacon: friends can play on a server at your home**
+
+- **No domain, no open port, no certificate.** Run a Bedrock server on your PC or in your home, show it in a friends list, and friends join it like a friend's world, on consoles too. The game goes through StrataMC on your PC, still encrypted between your friend and the server, so keep StrataMC open. It needs a server from Minecraft 1.26.70 on.
+- It's also made for connections that share an internet address with others (CGNAT, mobile data). Some networks don't allow a direct connection; then joining fails.
+- Consoles on your home network can join such a server through Beacon too.
+
+**Fixed**
+
+- After somebody left, the world could disappear from everybody's friends list until Beacon was started again.
+- Friends could wait at "Connecting to multiplayer game" until Minecraft gave up, if Xbox didn't tell Beacon that they had come.
+
 ## [0.36.0] beta — 2026-12-27
 
 **Beacon**
