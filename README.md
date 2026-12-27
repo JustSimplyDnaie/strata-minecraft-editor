@@ -163,12 +163,13 @@ StrataMC needs a free **dnaie.com account**. You sign in once in your browser, a
 
 Windows 10/11 (64-bit). Download `strata.exe` from the latest release and run it; there's no installer.
 
-**Linux:** download `strata-linux-x86_64.tar.gz` (or `strata-linux-aarch64.tar.gz` for ARM), unpack it,
+**Linux:** download `strata-linux-x86_64.tar.gz` (or `strata-linux-aarch64.tar.gz` for ARM) from
+[version 0.34.0](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.34.0), the newest one for Linux, unpack it,
 then run `./strata`, or `./install.sh` to add it to your apps menu. Settings and data live in
 `~/.local/share/strata`.
 
-**Android:** 8.0 or newer on a 64-bit ARM phone or tablet. Download `strata-android-arm64.apk` from the latest
-release and open it; Android asks you to allow installs from your browser the first time. The phone app has its
+**Android:** 8.0 or newer on a 64-bit ARM phone or tablet. Download `strata-android-arm64.apk` from
+[version 0.34.0](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.34.0), the newest one for Android, and open it; Android asks you to allow installs from your browser the first time. The phone app has its
 own interface, made for touch: the 2D map with area selection, players and inventories, world settings, NBT editing,
 world checks and the LAN relay. Tablets get the PC layout. Android doesn't have placing blocks in 3D, server hosting, AI
 assistants and the AI player, Discord or preferences sync, and phones don't have the pack editor. Minecraft on Android hides its worlds from other apps:

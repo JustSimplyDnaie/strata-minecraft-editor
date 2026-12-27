@@ -3,6 +3,26 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.34.1] beta — 2026-12-27
+
+**The AI player**
+
+- **It knows whether it may build and mine.** Without the permission, in adventure mode or as a spectator it says so at once, instead of walking to every block and failing. Where a server puts blocks back (the spawn, somebody's land), it leaves the place alone and goes elsewhere.
+- **What kind of world is it?** "About this world" on the AI player's page shows the game mode, difficulty, cheats and game rules, such as whether you keep your things when you die. Your assistant can look them up too, and hears when one changes.
+- **On fire, it runs into the nearest water.** Before, it only burned on while it was busy.
+- **Armour goes on with a full hotbar too.** It kept changing the pieces over and never put one on.
+- **Getting a big heap of wood:** if the last logs can't be reached, it goes on to other trees.
+- A death by an ender crystal is no longer blamed on a bed.
+
+**Friends and invites**
+
+- **Accept friend requests by itself.** If you switch it on, StrataMC looks for friend requests to the AI player's account every five minutes while it's open, and accepts them: at most 25 a day, unless you untick that. It's off at first. Invites to Realms and worlds still wait for you.
+
+**Strata admins**
+
+- An account can now be a Strata admin without being an admin of dnaie.com. All that allows is switching safeguards off for testing. While one is off, StrataMC asks dnaie.com once a day whether that still holds, and switches them on again if not.
+- What an AI player may do only on a server on your own PC (seeing through walls, hitting very fast, hitting a player first) now has a safeguard for each, and an admin can switch it off right where the option is.
+
 ## [0.34.0] beta — 2026-12-27
 
 **Friends and invites, for the AI player's Microsoft account**
