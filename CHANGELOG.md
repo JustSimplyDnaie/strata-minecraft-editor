@@ -3,6 +3,17 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.34.3] beta — 2026-12-27
+
+**A player's things as a pack**
+
+- **Save as… > Pack for other worlds** puts everything a player carries into a small pack: inventory, armour, ender chest and XP. Add it to another world, type one command such as `/function alex_things`, and a chest with all of it appears where you stand. Names, enchantments and shulker boxes in shulker boxes stay as they are. The player in the old world keeps everything.
+- For Bedrock it's a behavior pack (cheats have to be on in the other world), for Java a data pack. The Java one hasn't been tried in a real game yet.
+
+**Fixed**
+
+- A friend's world was listed twice when two friends played in it.
+
 ## [0.34.2] beta — 2026-12-27
 
 **The AI player fights much better**
