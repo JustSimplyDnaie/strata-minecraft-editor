@@ -162,6 +162,7 @@ StrataMC needs a free **dnaie.com account**. You sign in once in your browser, a
 ## Download
 
 Windows 10/11 (64-bit). Download `strata.exe` from the latest release and run it; there's no installer.
+Small versions are for Windows only.
 
 **Linux:** download `strata-linux-x86_64.tar.gz` (or `strata-linux-aarch64.tar.gz` for ARM) from
 [version 0.34.0](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.34.0), the newest one for Linux, unpack it,
