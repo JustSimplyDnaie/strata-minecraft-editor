@@ -41,6 +41,9 @@ Realms, friends' worlds and Minecraft's line on the internet follow gophertunnel
 Dragonfly Tech, MIT licence, Copyright (c) 2019 Dragonfly Tech, https://github.com/df-mc/go-xsapi , and
 bedrock-protocol by PrismarineJS, MIT licence, Copyright (c) 2016 mhsjlw,
 https://github.com/PrismarineJS/bedrock-protocol . go-xsapi has the same licence text as dragonfly.
+Signing in as a game and being shown as online follow go-xsapi, gophertunnel and prismarine-auth (see above).
+Beacon's world in a friends list follows bedrock-portal by LucienHH, MIT licence, Copyright (c) 2020 LucienHH,
+https://github.com/LucienHH/bedrock-portal , and go-xsapi and gophertunnel (see above).
 
 Minecraft is a trademark of Mojang Synergies AB. Strata is not an official Minecraft
 product and is not approved by or associated with Mojang or Microsoft.

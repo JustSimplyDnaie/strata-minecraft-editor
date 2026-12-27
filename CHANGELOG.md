@@ -3,6 +3,26 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.35.0] beta — 2026-12-27
+
+**Beacon**
+
+- "Bedrock forwarding" (in the Android app "LAN relay") is called **Beacon** now. It lights up a server on your network, so that consoles and phones can join it. Your saved servers are still there.
+- **New: show a server in a friends list.** A Microsoft account shows an open world to its Xbox friends; whoever joins it is sent on to your server, also from outside your home. It can accept friend requests by itself, within seconds. So on a console it's enough to add the account and join. Off at first: it signs in under Minecraft's name, which Microsoft doesn't allow, and the account can be banned for good. StrataMC says so and asks first. Tried with Minecraft for Windows and a big public server. Not tried yet: a small server of your own, and consoles. Not in the Android app.
+
+**Easier to invite**
+
+- **The AI player's account can show as online** to its Xbox friends while StrataMC is open. It's off at first. It takes a second Microsoft sign-in under Minecraft's name, which Microsoft doesn't allow: the account can be banned for good, and StrataMC says so and asks before it does anything. Friends see it as online in Minecraft, never where. Tried with a real account on a PlayStation. Not in the Android app.
+- **Joining through an invite works now.** Until now the invite was found, but the world turned the AI player away. It asks Xbox for a place in the world first, as the game does, and gives it back when it leaves. Tried with a world only the invited can join. It needs "Show it as online to its friends".
+- In your own world, StrataMC no longer asks whether the owner agrees to an AI player.
+- When a server ends the connection without a reason in words, StrataMC says what the number means, where that's known.
+
+**Fixed**
+
+- In the AI player's list of servers, "Forget" could cover "Play here".
+- **Add to Claude Code** also works if you only have the Claude desktop app. Before, it said Claude Code wasn't on PATH.
+- **Beacon sees the newest Bedrock servers as online.** Mojang's server from 1.26.71 on doesn't answer the old kind of ping, so Beacon took it for offline and let nobody join. It asks both ways now.
+
 ## [0.34.3] beta — 2026-12-27
 
 **A player's things as a pack**

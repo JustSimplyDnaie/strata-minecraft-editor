@@ -101,8 +101,8 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
 - Packs in Minecraft's folders are only read; StrataMC works on its own copies.
 
 **Servers**
-- **Bedrock forwarding** (called LAN relay in the Android app): show a Bedrock server in the LAN games list of the devices on your
-  network, and join it from there, with the PC or the Android app as the relay. StrataMC lets the device in and
+- **Beacon** (until 0.34 called Bedrock forwarding, or LAN relay in the Android app): show a Bedrock server in the LAN games
+  list of the devices on your network, and join it from there, with the PC or the Android app in between. StrataMC lets the device in and
   sends it on; after that it plays on the server directly. Tested on iPhone, Android, PC and PlayStation.
 - **Host a server:** get the official Bedrock or Java server from Mojang with one click (after you accept the
   [Minecraft EULA](https://aka.ms/MinecraftEULA)), or pick one you already have. Live console, easy settings, player lists and
@@ -165,16 +165,16 @@ Windows 10/11 (64-bit). Download `strata.exe` from the latest release and run it
 Small versions are for Windows only.
 
 **Linux:** download `strata-linux-x86_64.tar.gz` (or `strata-linux-aarch64.tar.gz` for ARM) from
-[version 0.34.0](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.34.0), the newest one for Linux, unpack it,
+[version 0.35.0](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.35.0), the newest one for Linux, unpack it,
 then run `./strata`, or `./install.sh` to add it to your apps menu. Settings and data live in
 `~/.local/share/strata`.
 
 **Android:** 8.0 or newer on a 64-bit ARM phone or tablet. Download `strata-android-arm64.apk` from
-[version 0.34.0](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.34.0), the newest one for Android, and open it; Android asks you to allow installs from your browser the first time. The phone app has its
+[version 0.35.0](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.35.0), the newest one for Android, and open it; Android asks you to allow installs from your browser the first time. The phone app has its
 own interface, made for touch: the 2D map with area selection, players and inventories, world settings, NBT editing,
-world checks and the LAN relay. Tablets get the PC layout. Android doesn't have placing blocks in 3D, server hosting, AI
+world checks and Beacon. Tablets get the PC layout. Android doesn't have placing blocks in 3D, server hosting, AI
 assistants and the AI player, Discord or preferences sync, and phones don't have the pack editor. Minecraft on Android hides its worlds from other apps:
-**Get a world from Minecraft** in the app shows the ways to get one out. The LAN relay
+**Get a world from Minecraft** in the app shows the ways to get one out. Beacon
 in the app works with Minecraft Bedrock (tested on iPhone, Android, PC and PlayStation).
 
 **Companion on Android:** a second player that joins your world, follows you and guards you. It goes by simple rules,
