@@ -3,6 +3,30 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.34.2] beta — 2026-12-27
+
+**The AI player fights much better**
+
+- **It fights behind its shield.** It walks up with the shield raised, stays at the edge of its reach, and lowers it only to hit. In our duels on a real server, two AI players with the same gear, the new way won 93 of 96 against the old one.
+- It takes a shield from its bag into the other hand by itself.
+- It eats only when the other player is well away, and stops when they come close.
+- How far it reaches, how fast it hits and turns, and whom it may fight stay as they were.
+
+**The right tool, and no other**
+
+- Blocks that no tool helps with (glass, leaves, flowers) are broken with the bare hand. Before, it used whatever it was holding, even its sword, which wears out twice as fast that way.
+- It fetches a better weapon from its bag, and hits with a sword rather than an axe if it has one.
+- When it's done working it puts the tool away.
+
+**For admins**
+
+- All safeguards can be switched off, or on again, with one button.
+
+**Fixed**
+
+- The start screen showed one file twice when it had been opened in two ways.
+- An update is offered only if there is one for your system. Small versions like this one are for Windows only.
+
 ## [0.34.1] beta — 2026-12-27
 
 **The AI player**
