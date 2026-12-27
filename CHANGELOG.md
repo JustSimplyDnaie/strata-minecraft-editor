@@ -3,6 +3,12 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.37.3b] — 2026-12-27
+
+For Windows, Linux and Android. On Linux and Android it also brings everything from 0.37.1b and 0.37.2b, above all this: StrataMC no longer stands still when Beacon shows a public server.
+
+- **Beacon:** the two ways to join, on your home network and in a friends list, are now explained one by one. Settings that only matter at home are hidden when you only use the friends list.
+
 ## [0.37.2b] — 2026-12-27
 
 - **Fixed:** StrataMC stood still when Beacon showed a public server, such as a big network with its own address. That was so since 0.37.0.

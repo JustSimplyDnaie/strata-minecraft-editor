@@ -162,15 +162,15 @@ StrataMC needs a free **dnaie.com account**. You sign in once in your browser, a
 ## Download
 
 Windows 10/11 (64-bit). Download `strata.exe` from the latest release and run it; there's no installer.
-Small versions are for Windows only.
+Most small versions are for Windows only.
 
 **Linux:** download `strata-linux-x86_64.tar.gz` (or `strata-linux-aarch64.tar.gz` for ARM) from
-[version 0.37.0](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.37.0), the newest one for Linux, unpack it,
+[version 0.37.3](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.37.3), the newest one for Linux, unpack it,
 then run `./strata`, or `./install.sh` to add it to your apps menu. Settings and data live in
 `~/.local/share/strata`.
 
 **Android:** 8.0 or newer on a 64-bit ARM phone or tablet. Download `strata-android-arm64.apk` from
-[version 0.37.0](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.37.0), the newest one for Android, and open it; Android asks you to allow installs from your browser the first time. The phone app has its
+[version 0.37.3](https://github.com/JustSimplyDnaie/strata-minecraft-editor/releases/tag/v0.37.3), the newest one for Android, and open it; Android asks you to allow installs from your browser the first time. The phone app has its
 own interface, made for touch: the 2D map with area selection, players and inventories, world settings, NBT editing,
 world checks and Beacon. Tablets get the PC layout. Android doesn't have placing blocks in 3D, server hosting, AI
 assistants and the AI player, Discord or preferences sync, and phones don't have the pack editor. Minecraft on Android hides its worlds from other apps:
@@ -208,7 +208,7 @@ Advanced mode any folder), so back those up first. It doesn't change a world tha
 StrataMC uses [Semantic Versioning](https://semver.org): `MAJOR.MINOR.PATCH`.
 
 - **While in beta (0.x):** a new MINOR version (0.38.0) brings a batch of new features for all systems; a PATCH version (0.37.1) brings
-  fixes and small improvements, for Windows only.
+  fixes and small improvements, mostly for Windows only.
 - **The letter behind it:** `b` is a published version (beta), `a` one that's only being tried out.
 - **From 1.0.0:** a new MAJOR version is reserved for changes that could affect how your existing files are handled.
 - **Version and build:** each build shows its version and build stamp in **Help → About** and in the
