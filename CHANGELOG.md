@@ -3,6 +3,34 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.34.0] beta — 2026-12-27
+
+**Friends and invites, for the AI player's Microsoft account**
+
+- **New square: Friends and invites.** See friend requests and invites to Realms and worlds, accept or decline them, send friend requests, join a Realm by its code or link, and invite friends to a Realm the account owns.
+- Nothing is fetched or accepted by itself. Joining a Realm doesn't yet let the AI player play there: you still tick that it's allowed.
+- Your assistant can handle these when you ask it to, if you switch that on. It's off at first.
+- This is new and hasn't been tried with every account. If Xbox or Realms refuses something, the page says so. Sending world invites isn't possible yet.
+
+**The AI player**
+
+- **It comes back by itself.** When a world in your home network stops answering, it looks for it for 15 minutes and rejoins. A fight you asked for meanwhile starts once you're both back.
+- **Gathering understands what you mean:** "cobblestone" is mined from stone, "raw iron" and "diamond" from their ores. If it needs a better tool first, it says so instead of breaking blocks for nothing.
+- **"Make a stone axe" is one order now.** With an empty bag it gets logs, makes a table and a wooden pickaxe, digs down to the stone and crafts the axe, without the AI having to think of every step.
+- **"Get me 64 logs" is one order too.** It gets them, comes to you and hands them over.
+- **Gathering is several times faster.** It takes everything in reach before it picks up, makes itself an axe before a big heap of wood, and looks further by itself when nothing is left in view.
+- **It stays out of the water.** It walks round it where there's a way, picks trees on dry ground, and climbs out before it works. If it has no other way, it puts a block under its feet or holds still.
+- **It no longer gets stuck for good.** If it doesn't get on with something, it tries the next block or another way, and says so.
+- **It tells you how it's going** in the game: what it does first, halfway through a big job, and when it's done.
+- With a Microsoft account, its lines in the normal chat now carry the account's number, as Minecraft's own do. Whether others see them also depends on the chat settings of that account.
+- A crafting step the server refuses is tried again.
+- Its own whispers no longer show up as "the server's answer to your command".
+- "What happened" shows the newest events instead of the oldest.
+
+**The start screen**
+
+- Files and copies that are gone are no longer listed, and two files with one name say which folder sets them apart.
+
 ## [0.33.1] beta — 2026-12-26
 
 **The AI player's page, sorted out**
