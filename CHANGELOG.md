@@ -3,6 +3,12 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.37.2b] — 2026-12-27
+
+- **Fixed:** StrataMC stood still when Beacon showed a public server, such as a big network with its own address. That was so since 0.37.0.
+- **Beacon:** your server keeps its place in the friends list when Beacon or StrataMC restarts. Minecraft's **Reconnect** button should then find it again, instead of looking for the old one.
+- **Fixed:** the log hid StrataMC's own version number, because it took it for a web address.
+
 ## [0.37.1b] — 2026-12-27
 
 **Beacon**
