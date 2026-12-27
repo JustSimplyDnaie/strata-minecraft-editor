@@ -3,6 +3,16 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.36.0] beta — 2026-12-27
+
+**Beacon**
+
+- **Servers with a certificate count as online now**, such as Geyser servers with a domain. Beacon asked them only the way they no longer answer, so it called them offline and let nobody join. The AI player can join them too.
+- **StrataMC says when consoles may not get in.** A PlayStation only follows to a server with a domain name and a certificate; Minecraft on a PC doesn't mind.
+- The server that's showing is now part of your list of servers, instead of a box of its own.
+- An address with the port behind it, like `play.example.com:19133`, works now.
+- After someone was sent on, Beacon says that Minecraft may ask them to trust the server first.
+
 ## [0.35.0] beta — 2026-12-27
 
 **Beacon**
