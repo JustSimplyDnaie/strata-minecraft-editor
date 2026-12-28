@@ -3,6 +3,14 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.38.2b] — 2026-12-28
+
+For Windows.
+
+- **Beacon comes back by itself.** If it was on when StrataMC closed, it starts again when StrataMC opens, also after an update, a crash or a shutdown. Stop keeps it off, and a switch on Beacon's page turns this off. After this update, press Start once.
+- **Fixed:** "Minecraft Bedrock (your install)" works as a texture pack again, with the blocks and items of all the game's updates.
+- **For the command line and AI assistants:** `transfer_player` moves everything a player has into one shulker box for somebody else, as "Transfer player…" does. At first it only shows what would move.
+
 ## [0.38.1b] — 2026-12-28
 
 For Windows.
