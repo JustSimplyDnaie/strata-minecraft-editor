@@ -3,6 +3,15 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.38.1b] — 2026-12-28
+
+For Windows.
+
+- **Armour trims are shown:** by name in an item's details, on its icon, and on armour that players wear in 3D. The pictures come from your own Minecraft or from Mojang's download. Without them, you see the name.
+- **Fixed, signing in the AI player:** Microsoft's page said the request wasn't valid. StrataMC now opens the page without the code in its address and copies the code for you, so you only paste it.
+- **Beacon shows the real ping.** It used to show how long the whole check of a server took, which is four or five times as much.
+- **Fixed, Beacon:** the waiting room before a server knows the shape of every block, so Minecraft no longer reports missing ones.
+
 ## [0.38.0b] — 2026-12-27
 
 For Windows, Linux and Android. Hosting a server works on Windows and Linux.
