@@ -112,7 +112,7 @@ and undo for world edits. It is one app for Windows, Linux and Android, with no 
   Windows Firewall (only after you accept Windows' own prompt). On Windows, protection like Smart App Control can block a server program; StrataMC tells you when it does.
 
 **Discord**
-- Rich Presence (Settings → Discord, on by default): shows "Editing a Minecraft world" on your Discord profile; the world name only if you allow it.
+- Rich Presence (Settings → Discord, on by default): shows "Editing a Minecraft world" on your Discord profile, or that you're hosting or relaying a server; the world name and Beacon's Xbox name only if you allow it.
 
 **Optimise**
 - See where a world's space goes (orphan entities, bloated palettes, unused maps, old records…) with

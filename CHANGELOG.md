@@ -3,6 +3,21 @@
 All notable changes to Strata by JustSimplyDnaie. Versions follow [Semantic Versioning](https://semver.org).
 While Strata is in beta (0.x), a MINOR version adds features and a PATCH version only fixes bugs.
 
+## [0.38.4b] — 2026-12-30
+
+For Windows.
+
+- **Discord shows your server.** Your Discord profile says when StrataMC is hosting a server, or relaying one with Beacon. The server's name and address are never shown.
+- **Let people find it:** with "Include Beacon's Xbox name" in Settings, Discord, your profile also says which Xbox account to add to join. It's off until you switch it on.
+
+## [0.38.3b] — 2026-12-30
+
+For Windows.
+
+- **Beacon is back sooner after your internet drops out.** It notices a lost connection within about 16 seconds instead of up to 90, waits for the network, and then shows your server again in the same place in the friends list. A short dropout no longer takes it down.
+- **Players on more servers count too.** If your server is a hub with others behind it, write their ports under "Also count players on" on Beacon's page. The friends list then shows how many play on all of them.
+- **Beacon finds a server that moved** to a new address under the same name, without a new start.
+
 ## [0.38.2b] — 2026-12-28
 
 For Windows.
